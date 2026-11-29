@@ -27,6 +27,8 @@ package com.monsters.ai
 		public static const MIRANDA_IDS:Array = [51];
 
 		public static const PUMPKIN_IDS:Array = [61];
+
+		public static const CHRISTMAS_IDS:Array = [71];
 		
 		public static const k_DIGIT_LEVEL:uint = 0;
 		
@@ -53,6 +55,7 @@ package com.monsters.ai
 				"moloch":MOLOCH_IDS,
 				"miranda":MIRANDA_IDS,
 				"pumpkin":PUMPKIN_IDS,
+				"christmas":CHRISTMAS_IDS,
 				"b":B_IDS
 			};
 			_tribes.l = {
@@ -147,6 +150,19 @@ package com.monsters.ai
 				"fail":KEYS.Get("ai_descenttribe_fail"),
 				"profilepic":"worldmap/rollover/tribe_jerry.png"
 			};
+			_tribes.christmas = {
+				"id":8,
+				"name":"Minuette",
+				"process":PROCESS7,
+				"type":WMATTACK.TYPE_NERD,
+				"taunt":KEYS.Get("ai_descenttribe_taunt"),
+				"splash":"popups/tribe_minuette.png",
+				"description":KEYS.Get("ai_descenttribe_description"),
+				"succ":KEYS.Get("ai_descenttribe_succ"),
+				"succ_stream":KEYS.Get("ai_descenttribe_succstream"),
+				"fail":KEYS.Get("ai_descenttribe_fail"),
+				"profilepic":"worldmap/rollover/tribe_minuette.png"
+			};
 			_infernotribes = {};
 			_infernotribes.d = {
 				"id":1,
@@ -223,7 +239,7 @@ package com.monsters.ai
 			{
 				return _eventtribes.b;
 			}
-			if(wmid == EnumYardType.RESOURCE || EnumYardType.STRONGHOLD || wmid == EnumYardType.FORTIFICATION || wmid == EnumYardType.MOLOCH_OUTPOST || wmid == EnumYardType.MIRANDA_OUTPOST || wmid == EnumYardType.PUMPKIN_OUTPOST){
+			if(wmid == EnumYardType.RESOURCE || EnumYardType.STRONGHOLD || wmid == EnumYardType.FORTIFICATION || wmid == EnumYardType.MOLOCH_OUTPOST || wmid == EnumYardType.MIRANDA_OUTPOST || wmid == EnumYardType.PUMPKIN_OUTPOST || wmid == EnumYardType.CHRISTMAS_OUTPOST){
 				switch(tribe_index){
 					case 0: return _tribes.l;
 					case 1: return _tribes.k;
@@ -232,6 +248,7 @@ package com.monsters.ai
 					case 4: return _tribes.moloch;
 					case 5: return _tribes.miranda;
 					case 6: return _tribes.pumpkin;
+					case 7: return _tribes.christmas;
 				}
 			}
 			for(_loc3_ in _assoc)

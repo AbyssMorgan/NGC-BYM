@@ -22,7 +22,8 @@ import {
 	ULTIMATE_RESOURCE_SEED,
 	TRIBE_OUTPOST_SEED,
 	MOLOCH_TRIBE_OUTPOST_SEED,
-	PUMPKIN_TRIBE_OUTPOST_SEED,
+	// PUMPKIN_TRIBE_OUTPOST_SEED,
+	CHRISTMAS_TRIBE_OUTPOST_SEED,
 	STRUCTURE_LEVELS,
 } from "../../../config/MapRoom3Config.js";
 
@@ -281,31 +282,57 @@ export const getGeneratedCells = (): Map<number, GeneratedCell> => {
 		}
 	}
 
-	// ============================================================================
-	// PHASE 7: Pumpkin Outpost
-	// ============================================================================
-	const pumpkinRng = alea(PUMPKIN_TRIBE_OUTPOST_SEED);
-	const maxPumpkinAttempts = (WIDTH - 2 * CELL_EDGE) * (HEIGHT - 2 * CELL_EDGE) * 0.10; // 10 %
+	// // ============================================================================
+	// // PHASE Event: Pumpkin Outpost
+	// // ============================================================================
+	// const pumpkinRng = alea(PUMPKIN_TRIBE_OUTPOST_SEED);
+	// const maxPumpkinAttempts = (WIDTH - 2 * CELL_EDGE) * (HEIGHT - 2 * CELL_EDGE) * 0.10; // 10 %
 
-	for (let attempt = 0; attempt < maxPumpkinAttempts; attempt++) {
-		const x = CELL_EDGE + Math.floor(pumpkinRng() * (WIDTH - 2 * CELL_EDGE));
-		const y = CELL_EDGE + Math.floor(pumpkinRng() * (HEIGHT - 2 * CELL_EDGE));
+	// for (let attempt = 0; attempt < maxPumpkinAttempts; attempt++) {
+	// 	const x = CELL_EDGE + Math.floor(pumpkinRng() * (WIDTH - 2 * CELL_EDGE));
+	// 	const y = CELL_EDGE + Math.floor(pumpkinRng() * (HEIGHT - 2 * CELL_EDGE));
 
-		const key = cellKey(x, y);
+	// 	const key = cellKey(x, y);
 		
-		if (!occupiedCells.has(key)) {
-			const pumpkinOutpostLevels = STRUCTURE_LEVELS[EnumYardType.PUMPKIN_OUTPOST];
-			const pumpkinLevel = Math.floor(pumpkinRng() * pumpkinOutpostLevels.length);
-			cells.push({
-				x,
-				y,
-				type: EnumYardType.PUMPKIN_OUTPOST,
-				level: pumpkinOutpostLevels[pumpkinLevel],
-				tribe: 6,
-			});
-			occupiedCells.add(key);
-		}
-	}
+	// 	if (!occupiedCells.has(key)) {
+	// 		const pumpkinOutpostLevels = STRUCTURE_LEVELS[EnumYardType.PUMPKIN_OUTPOST];
+	// 		const pumpkinLevel = Math.floor(pumpkinRng() * pumpkinOutpostLevels.length);
+	// 		cells.push({
+	// 			x,
+	// 			y,
+	// 			type: EnumYardType.PUMPKIN_OUTPOST,
+	// 			level: pumpkinOutpostLevels[pumpkinLevel],
+	// 			tribe: 6,
+	// 		});
+	// 		occupiedCells.add(key);
+	// 	}
+	// }
+
+	// // ============================================================================
+	// // PHASE Event: Christmas Outpost
+	// // ============================================================================
+	// const christmasRng = alea(CHRISTMAS_TRIBE_OUTPOST_SEED);
+	// const maxPumpkinAttempts = (WIDTH - 2 * CELL_EDGE) * (HEIGHT - 2 * CELL_EDGE) * 0.10; // 10 %
+
+	// for (let attempt = 0; attempt < maxPumpkinAttempts; attempt++) {
+	// 	const x = CELL_EDGE + Math.floor(christmasRng() * (WIDTH - 2 * CELL_EDGE));
+	// 	const y = CELL_EDGE + Math.floor(christmasRng() * (HEIGHT - 2 * CELL_EDGE));
+
+	// 	const key = cellKey(x, y);
+		
+	// 	if (!occupiedCells.has(key)) {
+	// 		const christmasOutpostLevels = STRUCTURE_LEVELS[EnumYardType.CHRISTMAS_OUTPOST];
+	// 		const christmasLevel = Math.floor(christmasRng() * christmasOutpostLevels.length);
+	// 		cells.push({
+	// 			x,
+	// 			y,
+	// 			type: EnumYardType.CHRISTMAS_OUTPOST,
+	// 			level: christmasOutpostLevels[christmasLevel],
+	// 			tribe: 6,
+	// 		});
+	// 		occupiedCells.add(key);
+	// 	}
+	// }
 
 	cachedCells = new Map(cells.map(cell => [cellKey(cell.x, cell.y), cell]));
 	return cachedCells;

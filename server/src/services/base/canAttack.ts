@@ -17,7 +17,7 @@ export const canAttack = (attackerSave: Save, defenderSave: Save, mapversion?: M
 	if(defenderSave.name == 'sandbox' || defenderSave.name == 'Hellstar') return false;
 	const isOwner = defenderSave.type !== BaseType.INFERNO && attackerSave.saveuserid === defenderSave.saveuserid;
 
-	if(defenderSave.wmid == EnumYardType.PUMPKIN_OUTPOST){
+	if(defenderSave.wmid == EnumYardType.PUMPKIN_OUTPOST || defenderSave.wmid == EnumYardType.CHRISTMAS_OUTPOST){
 		return true;
 	}
 	if(defenderSave.wmid == 1 || defenderSave.wmid == 11 || defenderSave.wmid == 21 || defenderSave.wmid == 31 || defenderSave.wmid == EnumYardType.MOLOCH_OUTPOST || defenderSave.wmid == EnumYardType.MIRANDA_OUTPOST){

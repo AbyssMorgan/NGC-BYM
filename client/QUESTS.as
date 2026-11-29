@@ -117,6 +117,7 @@ package
 				"assault_mo_3":0,
 				"assault_mo_4":0,
 				"assault_pumpkin":0,
+				"assault_christmas":0,
 				"assault_sh":0,
 				"assault_ro":0,
 				"assault_de":0,
@@ -5448,6 +5449,454 @@ package
 					"rules":
 					{
 						"assault_pumpkin": 1000
+					}
+				},
+				
+				{
+					"order": 10,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(10)],
+					"id": "ASSAULT_CHRISTMAS_10",
+					"group": 3,
+					"name": "Minuette x10",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/10.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"rules":
+					{
+						"assault_christmas": 10
+					}
+				},
+				{
+					"order": 20,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(20)],
+					"id": "ASSAULT_CHRISTMAS_20",
+					"group": 3,
+					"name": "Minuette x20",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/20.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_10",
+					"rules":
+					{
+						"assault_christmas": 20
+					}
+				},
+				{
+					"order": 30,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(30)],
+					"id": "ASSAULT_CHRISTMAS_30",
+					"group": 3,
+					"name": "Minuette x30",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/30.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_20",
+					"rules":
+					{
+						"assault_christmas": 30
+					}
+				},
+				{
+					"order": 40,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(40)],
+					"id": "ASSAULT_CHRISTMAS_40",
+					"group": 3,
+					"name": "Minuette x40",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/40.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_30",
+					"rules":
+					{
+						"assault_christmas": 40
+					}
+				},
+				{
+					"order": 50,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(50)],
+					"id": "ASSAULT_CHRISTMAS_50",
+					"group": 3,
+					"name": "Minuette x50",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/50.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_40",
+					"rules":
+					{
+						"assault_christmas": 50
+					}
+				},
+				{
+					"order": 60,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(60)],
+					"id": "ASSAULT_CHRISTMAS_60",
+					"group": 3,
+					"name": "Minuette x60",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/60.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_50",
+					"rules":
+					{
+						"assault_christmas": 60
+					}
+				},
+				{
+					"order": 70,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(70)],
+					"id": "ASSAULT_CHRISTMAS_70",
+					"group": 3,
+					"name": "Minuette x70",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/70.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_60",
+					"rules":
+					{
+						"assault_christmas": 70
+					}
+				},
+				{
+					"order": 80,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(80)],
+					"id": "ASSAULT_CHRISTMAS_80",
+					"group": 3,
+					"name": "Minuette x80",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/80.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_70",
+					"rules":
+					{
+						"assault_christmas": 80
+					}
+				},
+				{
+					"order": 90,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(90)],
+					"id": "ASSAULT_CHRISTMAS_90",
+					"group": 3,
+					"name": "Minuette x90",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/90.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_80",
+					"rules":
+					{
+						"assault_christmas": 90
+					}
+				},
+				{
+					"order": 100,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(100)],
+					"id": "ASSAULT_CHRISTMAS_100",
+					"group": 3,
+					"name": "Minuette x100",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/100.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_90",
+					"rules":
+					{
+						"assault_christmas": 100
+					}
+				},
+				{
+					"order": 150,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(150)],
+					"id": "ASSAULT_CHRISTMAS_150",
+					"group": 3,
+					"name": "Minuette x150",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/150.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_100",
+					"rules":
+					{
+						"assault_christmas": 150
+					}
+				},
+				{
+					"order": 200,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(200)],
+					"id": "ASSAULT_CHRISTMAS_200",
+					"group": 3,
+					"name": "Minuette x200",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/200.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_150",
+					"rules":
+					{
+						"assault_christmas": 200
+					}
+				},
+				{
+					"order": 250,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(250)],
+					"id": "ASSAULT_CHRISTMAS_250",
+					"group": 3,
+					"name": "Minuette x250",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/250.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_200",
+					"rules":
+					{
+						"assault_christmas": 250
+					}
+				},
+				{
+					"order": 300,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(300)],
+					"id": "ASSAULT_CHRISTMAS_300",
+					"group": 3,
+					"name": "Minuette x300",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/300.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_250",
+					"rules":
+					{
+						"assault_christmas": 300
+					}
+				},
+				{
+					"order": 350,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(350)],
+					"id": "ASSAULT_CHRISTMAS_350",
+					"group": 3,
+					"name": "Minuette x350",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/350.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_300",
+					"rules":
+					{
+						"assault_christmas": 350
+					}
+				},
+				{
+					"order": 400,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(400)],
+					"id": "ASSAULT_CHRISTMAS_400",
+					"group": 3,
+					"name": "Minuette x400",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/400.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_350",
+					"rules":
+					{
+						"assault_christmas": 400
+					}
+				},
+				{
+					"order": 450,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(450)],
+					"id": "ASSAULT_CHRISTMAS_450",
+					"group": 3,
+					"name": "Minuette x450",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/450.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_400",
+					"rules":
+					{
+						"assault_christmas": 450
+					}
+				},
+				{
+					"order": 500,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(500)],
+					"id": "ASSAULT_CHRISTMAS_500",
+					"group": 3,
+					"name": "Minuette x500",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/500.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_450",
+					"rules":
+					{
+						"assault_christmas": 500
+					}
+				},
+				{
+					"order": 550,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(550)],
+					"id": "ASSAULT_CHRISTMAS_550",
+					"group": 3,
+					"name": "Minuette x550",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/550.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_500",
+					"rules":
+					{
+						"assault_christmas": 550
+					}
+				},
+				{
+					"order": 600,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(600)],
+					"id": "ASSAULT_CHRISTMAS_600",
+					"group": 3,
+					"name": "Minuette x600",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/600.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_550",
+					"rules":
+					{
+						"assault_christmas": 600
+					}
+				},
+				{
+					"order": 650,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(650)],
+					"id": "ASSAULT_CHRISTMAS_650",
+					"group": 3,
+					"name": "Minuette x650",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/650.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_600",
+					"rules":
+					{
+						"assault_christmas": 650
+					}
+				},
+				{
+					"order": 700,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(700)],
+					"id": "ASSAULT_CHRISTMAS_700",
+					"group": 3,
+					"name": "Minuette x700",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/700.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_650",
+					"rules":
+					{
+						"assault_christmas": 700
+					}
+				},
+				{
+					"order": 750,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(750)],
+					"id": "ASSAULT_CHRISTMAS_750",
+					"group": 3,
+					"name": "Minuette x750",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/750.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_700",
+					"rules":
+					{
+						"assault_christmas": 750
+					}
+				},
+				{
+					"order": 800,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(800)],
+					"id": "ASSAULT_CHRISTMAS_800",
+					"group": 3,
+					"name": "Minuette x800",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/800.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_750",
+					"rules":
+					{
+						"assault_christmas": 800
+					}
+				},
+				{
+					"order": 850,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(850)],
+					"id": "ASSAULT_CHRISTMAS_850",
+					"group": 3,
+					"name": "Minuette x850",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/850.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_800",
+					"rules":
+					{
+						"assault_christmas": 850
+					}
+				},
+				{
+					"order": 900,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(900)],
+					"id": "ASSAULT_CHRISTMAS_900",
+					"group": 3,
+					"name": "Minuette x900",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/900.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_850",
+					"rules":
+					{
+						"assault_christmas": 900
+					}
+				},
+				{
+					"order": 950,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(950)],
+					"id": "ASSAULT_CHRISTMAS_950",
+					"group": 3,
+					"name": "Minuette x950",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/950.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_900",
+					"rules":
+					{
+						"assault_christmas": 950
+					}
+				},
+				{
+					"order": 1000,
+					"list": true,
+					"reward": [new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(0), new SecNum(1000)],
+					"id": "ASSAULT_CHRISTMAS_1000",
+					"group": 3,
+					"name": "Minuette x1000",
+					"description": "Destroy tribe outposts.<br>Destroyed #assault_christmas#\/1000.",
+					"hint": "",
+					"questimage": "tribe_minuette.png",
+					"prereq": "ASSAULT_CHRISTMAS_950",
+					"rules":
+					{
+						"assault_christmas": 1000
 					}
 				},
 

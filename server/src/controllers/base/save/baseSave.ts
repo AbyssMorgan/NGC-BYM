@@ -332,6 +332,15 @@ export const baseSave: KoaController = async (ctx) => {
 							userSave.credits += 1;
 							userSave.empirevalue += 1;
 							postgres.em.persist(userSave);
+						} else if(baseSave.wmid == EnumYardType.CHRISTMAS_OUTPOST){
+							if(userSave.stats == null){
+								userSave.stats = {};
+							}
+							userSave.stats.assault_christmas ??= 0;
+							userSave.stats.assault_christmas++;
+							userSave.credits += 10;
+							userSave.empirevalue += 10;
+							postgres.em.persist(userSave);
 						}
 						break;
 					}

@@ -1263,6 +1263,9 @@ package
 							if (serverData.stats.assault_pumpkin){
 								QUESTS._global.assault_pumpkin = serverData.stats.assault_pumpkin;
 							}
+							if (serverData.stats.assault_christmas){
+								QUESTS._global.assault_christmas = serverData.stats.assault_christmas;
+							}
 							if (serverData.stats.assault_ro && GLOBAL.assault_ro == 0){
 								GLOBAL.assault_ro = serverData.stats.assault_ro;
 								QUESTS._global.assault_ro = serverData.stats.assault_ro;
@@ -1811,6 +1814,8 @@ package
 					}
 				} else if(_wmID == EnumYardType.PUMPKIN_OUTPOST){
 					terrainType = "lava_ngc";
+				} else if(_wmID == EnumYardType.CHRISTMAS_OUTPOST){
+					terrainType = "grass";
 				}
 			} else if(!MapRoomManager.instance.isInMapRoom3 && GLOBAL._currentCell && (isOutpostOrInfernoOutpost || GLOBAL.mode == GLOBAL.e_BASE_MODE.WMATTACK || GLOBAL.mode == GLOBAL.e_BASE_MODE.WMVIEW)){
 				terrainType = (GLOBAL._currentCell as MapRoomCell).terrain;
@@ -3083,6 +3088,7 @@ package
 			_loc1_.assault_mo_3 = int(QUESTS._global.assault_mo_3);
 			_loc1_.assault_mo_4 = int(QUESTS._global.assault_mo_4);
 			_loc1_.assault_pumpkin = int(QUESTS._global.assault_pumpkin);
+			_loc1_.assault_christmas = int(QUESTS._global.assault_christmas);
 			_loc1_.assault_sh = int(QUESTS._global.assault_sh);
 			_loc1_.assault_ro = int(QUESTS._global.assault_ro);
 			_loc1_.assault_de = int(QUESTS._global.assault_de);
@@ -6114,7 +6120,23 @@ package
 
 		public static function get isOutpost():Boolean
 		{
-			return m_yardType == EnumYardType.OUTPOST || m_yardType == EnumYardType.RESOURCE || m_yardType == EnumYardType.STRONGHOLD || m_yardType == EnumYardType.FORTIFICATION || m_yardType == EnumYardType.MOLOCH_OUTPOST || m_yardType == EnumYardType.MIRANDA_OUTPOST || m_yardType == EnumYardType.PUMPKIN_OUTPOST;
+			return (
+				m_yardType == EnumYardType.OUTPOST
+				||
+				m_yardType == EnumYardType.RESOURCE
+				||
+				m_yardType == EnumYardType.STRONGHOLD
+				||
+				m_yardType == EnumYardType.FORTIFICATION
+				||
+				m_yardType == EnumYardType.MOLOCH_OUTPOST
+				||
+				m_yardType == EnumYardType.MIRANDA_OUTPOST
+				||
+				m_yardType == EnumYardType.PUMPKIN_OUTPOST
+				||
+				m_yardType == EnumYardType.CHRISTMAS_OUTPOST
+			);
 		}
 
 		public static function get isOutpostMapRoom2Only():Boolean
@@ -6129,7 +6151,25 @@ package
 
 		public static function get isOutpostOrInfernoOutpost():Boolean
 		{
-			return m_yardType == EnumYardType.OUTPOST || m_yardType == EnumYardType.INFERNO_OUTPOST || m_yardType == EnumYardType.RESOURCE || m_yardType == EnumYardType.STRONGHOLD || m_yardType == EnumYardType.FORTIFICATION || m_yardType == EnumYardType.MOLOCH_OUTPOST || m_yardType == EnumYardType.MIRANDA_OUTPOST || m_yardType == EnumYardType.PUMPKIN_OUTPOST;
+			return (
+				m_yardType == EnumYardType.OUTPOST
+				||
+				m_yardType == EnumYardType.INFERNO_OUTPOST
+				||
+				m_yardType == EnumYardType.RESOURCE
+				||
+				m_yardType == EnumYardType.STRONGHOLD
+				||
+				m_yardType == EnumYardType.FORTIFICATION
+				||
+				m_yardType == EnumYardType.MOLOCH_OUTPOST
+				||
+				m_yardType == EnumYardType.MIRANDA_OUTPOST
+				||
+				m_yardType == EnumYardType.PUMPKIN_OUTPOST
+				||
+				m_yardType == EnumYardType.CHRISTMAS_OUTPOST
+			);
 		}
 
 		public static function get isOutpostResource():Boolean

@@ -1127,7 +1127,8 @@ package
 						case EnumYardType.FORTIFICATION:
 						case EnumYardType.MOLOCH_OUTPOST:
 						case EnumYardType.MIRANDA_OUTPOST:
-						case EnumYardType.PUMPKIN_OUTPOST: {
+						case EnumYardType.PUMPKIN_OUTPOST:
+						case EnumYardType.CHRISTMAS_OUTPOST: {
 							imageGroupYardType = int(EnumYardType.OUTPOST);
 						}	
 					}
@@ -4196,7 +4197,11 @@ package
          {
             return new building135hit();
          }
-		 else if(this._type == 141 || this._type == 145)
+		 else if(this._type == 141)
+         {
+            return new building112hit();
+         }
+		 else if(this._type == 145)
          {
             return new building112hit();
          }
@@ -4243,6 +4248,18 @@ package
 		 else if(this._type == 155)
          {
             return new building24hit();
+         }
+		 else if(this._type == 156)
+         {
+            return new building112hit();
+         }
+		 else if(this._type == 157)
+         {
+            return new building112hit();
+         }
+		 else if(this._type == 158)
+         {
+            return new building112hit();
          }
          return !!_loc1_.hitCls ? new (_loc1_.hitCls as Class)() : new building1hit();
       }

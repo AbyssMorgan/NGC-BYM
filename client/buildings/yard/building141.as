@@ -13,11 +13,12 @@ package buildings.yard {
 			"buildStatus":0,
 			"type":"decoration",
 			"name":"#b_conqueror#",
-			"size":120,
+			"size":130,
 			"attackgroup":999,
 			"tutstage":200,
 			"sale":0,
 			"description":"",
+			"cls":BDECORATION,
 			"costs":[
 				{"r1":new SecNum(0), "r2":new SecNum(0), "r3":new SecNum(0), "r4":new SecNum(0), "r5":100000, "time":new SecNum(0), "re":[]}
 			],

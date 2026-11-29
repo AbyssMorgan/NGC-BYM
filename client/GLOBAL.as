@@ -1666,8 +1666,8 @@ package
 				return 5.0; // +500 % (Halloween 2026)
 			} else if(month == 11 && day >= 1 && day <= 8){
 				return 5.0; // +500 % (Halloween 2026)
-			} else if(month == 12 && day >= 24 && day <= 31){
-				return 10.0; // +1000 %
+			} else if(month == 12 && day >= 6 && day <= 31){
+				return 20.0; // +2000 % (Christmas 2026)
 			}
 			if(dayOfWeek == 0 || dayOfWeek == 6){
 				return 2.0; // +200 %
@@ -1685,8 +1685,8 @@ package
 				return 0.10; // +10 % (Halloween 2026)
 			} else if(month == 11 && day >= 1 && day <= 8){
 				return 0.10; // +10 % (Halloween 2026)
-			} else if(month == 12 && day >= 24 && day <= 31){
-				return 0.10; // +10 % (Christmas)
+			} else if(month == 12 && day >= 6 && day <= 31){
+				return 0.15; // +15 % (Christmas 2026)
 			}
 			if(dayOfWeek == 0 || dayOfWeek == 6){
 				return 0.05; // +5 %

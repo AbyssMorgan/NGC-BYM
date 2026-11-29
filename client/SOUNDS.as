@@ -7,6 +7,7 @@ package {
 	import flash.media.SoundMixer;
 	import flash.media.SoundTransform;
 	import flash.net.URLRequest;
+	import com.monsters.enums.EnumYardType;
 
 	public class SOUNDS {
 
@@ -128,7 +129,9 @@ package {
 			"op_80":"op/BGM_3002.mp3",
 			"op_100":"op/BGM_4001.mp3",
 			"op_110":"op/BGM_2007.mp3",
-			"op_120":"op/BGM_6016.mp3"
+			"op_120":"op/BGM_6016.mp3",
+			"op_christmas":"op/BGM_9026.mp3",
+			"op_halloween":"op/BGM_9014.mp3"
 		};
 
 		public static var music_volumes:Object = {
@@ -450,7 +453,7 @@ package {
 				case GLOBAL.e_BASE_MODE.WMATTACK:
 				case GLOBAL.e_BASE_MODE.VIEW:
 				case GLOBAL.e_BASE_MODE.WMVIEW: {
-					PlayMusicOP(BASE._level);
+					PlayMusicOP(BASE._level, BASE._wmID);
 					break;
 				}
 				case GLOBAL.e_BASE_MODE.BUILD:
@@ -463,7 +466,14 @@ package {
 			}
 		}
 
-		public static function PlayMusicOP(level:int) : void {
+		public static function PlayMusicOP(level:int, wmid:int) : void {
+			if(wmid == EnumYardType.CHRISTMAS_OUTPOST){
+				SOUNDS.PlayMusic("op_christmas", 0.5);
+				return;
+			} else if(wmid == EnumYardType.PUMPKIN_OUTPOST){
+				SOUNDS.PlayMusic("op_halloween", 0.5);
+				return;
+			}
 			if(level >= 120){
 				SOUNDS.PlayMusic("op_120", 0.5);
 			} else if(level >= 110){

@@ -155,6 +155,9 @@ package {
 	import buildings.yard.bi_townhall;
 	import buildings.yard.bi_academy;
 	import buildings.yard.airtrap;
+	import buildings.yard.bdg_christmastree1;
+	import buildings.yard.bdg_christmastree2;
+	import buildings.yard.bdg_christmastree3;
 	
 	public class YARD_PROPS {
 
@@ -314,6 +317,9 @@ package {
 			bi_townhall.DATA,          // ID 153
 			bi_academy.DATA,           // ID 154
 			airtrap.DATA,              // ID 155
+			bdg_christmastree1.DATA,   // ID 156
+			bdg_christmastree2.DATA,   // ID 157
+			bdg_christmastree3.DATA,   // ID 158
 		];
 		
 		public function YARD_PROPS(){

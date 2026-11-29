@@ -101,6 +101,7 @@ package
 						[432000, 60 * 60 * 24], // Level 4
 						[1728000, 60 * 60 * 24], // Level 5
 						[6912000, 60 * 60 * 24], // Level 6
+						[27648000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						150, // Level 1
@@ -109,6 +110,7 @@ package
 						600, // Level 4
 						750, // Level 5
 						900, // Level 6
+						1050, // Level 7
 					]
 				},
 				"C4":{
@@ -124,6 +126,7 @@ package
 						[576000, 60 * 60 * 24], // Level 4
 						[2304000, 60 * 60 * 24], // Level 5
 						[9216000, 60 * 60 * 24], // Level 6
+						[36864000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -132,6 +135,7 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C7":{
@@ -147,6 +151,7 @@ package
 						[8000000, 60 * 60 * 24], // Level 4
 						[32000000, 60 * 60 * 24], // Level 5
 						[128000000, 60 * 60 * 24], // Level 6
+						[512000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1.0, // Level 1
@@ -155,6 +160,7 @@ package
 						2.5, // Level 4
 						3.0, // Level 5
 						3.5, // Level 6
+						4.0, // Level 7
 					]
 				},
 				"C8":{
@@ -170,6 +176,7 @@ package
 						[18000000, 60 * 60 * 24], // Level 4
 						[72000000, 60 * 60 * 24], // Level 5
 						[288000000, 60 * 60 * 24], // Level 6
+						[1152000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						0.1, // Level 1
@@ -178,6 +185,7 @@ package
 						0.4, // Level 4
 						0.5, // Level 5
 						0.6, // Level 6
+						0.7, // Level 7
 					]
 				},
 				"C5":{
@@ -193,6 +201,7 @@ package
 						[20480000, 60 * 60 * 24], // Level 4
 						[81920000, 60 * 60 * 24], // Level 5
 						[327680000, 60 * 60 * 24], // Level 6
+						[1310720000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						0.2, // Level 1
@@ -201,6 +210,7 @@ package
 						0.5, // Level 4
 						0.6, // Level 5
 						0.7, // Level 6
+						0.8, // Level 7
 					]
 				},
 				"C9":{
@@ -216,6 +226,7 @@ package
 						[24000000, 60 * 60 * 24], // Level 4
 						[96000000, 60 * 60 * 24], // Level 5
 						[384000000, 60 * 60 * 24], // Level 6
+						[1536000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						0, // Level 1
@@ -224,6 +235,7 @@ package
 						12, // Level 4
 						16, // Level 5
 						20, // Level 6
+						24, // Level 7
 					]
 				},
 				"C10":{
@@ -239,6 +251,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -247,6 +260,7 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C11":{
@@ -262,6 +276,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -270,11 +285,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C12":{
 					"name":"lab_davename",
-					"order":10,
+					"order":9,
 					"description":"lab_davedesc",
 					"ability":"Rocket Range",
 					"upgrade_description":"lab_davedesc_u",
@@ -285,6 +301,7 @@ package
 						[135000000, 60 * 60 * 24], // Level 4
 						[540000000, 60 * 60 * 24], // Level 5
 						[2160000000, 60 * 60 * 24], // Level 6
+						[8640000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						140, // Level 1
@@ -293,11 +310,12 @@ package
 						260, // Level 4
 						300, // Level 5
 						340, // Level 6
+						380, // Level 7
 					]
 				},
 				"C13":{
 					"name":"lab_wormzername",
-					"order":8,
+					"order":10,
 					"description":"lab_wormzerdesc",
 					"ability":"Splash Damage",
 					"upgrade_description":"lab_wormzerdesc_u",
@@ -308,6 +326,7 @@ package
 						[90000000, 60 * 60 * 24], // Level 4
 						[360000000, 60 * 60 * 24], // Level 5
 						[1440000000, 60 * 60 * 24], // Level 6
+						[5760000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -316,11 +335,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C14":{
 					"name":"Additional damage multiplier",
-					"order":9,
+					"order":11,
 					"description":"Multiple fireball power",
 					"ability":"multiplier",
 					"upgrade_description":"Multiple fireball power",
@@ -331,6 +351,7 @@ package
 						[108000000, 60 * 60 * 24], // Level 4
 						[432000000, 60 * 60 * 24], // Level 5
 						[1728000000, 60 * 60 * 24], // Level 6
+						[6912000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						0.5, // Level 1
@@ -339,11 +360,12 @@ package
 						2.0, // Level 4
 						2.5, // Level 5
 						3.0, // Level 6
+						3.5, // Level 7
 					]
 				},
 				"C15":{
 					"name":"Additional speed",
-					"order":7,
+					"order":12,
 					"description":"Increase speed",
 					"ability":"Additional speed",
 					"upgrade_description":"Increase speed",
@@ -354,6 +376,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -362,11 +385,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C16":{
 					"name":"Additional speed",
-					"order":7,
+					"order":13,
 					"description":"Increase speed",
 					"ability":"Additional speed",
 					"upgrade_description":"Increase speed",
@@ -377,6 +401,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -385,11 +410,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"C19":{
 					"name":"Additional healing",
-					"order":10,
+					"order":14,
 					"description":"Increase healing power",
 					"ability":"Additional healing",
 					"upgrade_description":"Increase healing power",
@@ -400,6 +426,7 @@ package
 						[135000000, 60 * 60 * 24], // Level 4
 						[540000000, 60 * 60 * 24], // Level 5
 						[2160000000, 60 * 60 * 24], // Level 6
+						[8640000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -408,11 +435,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"IC5":{
 					"name":"Additional damage",
-					"order":7,
+					"order":15,
 					"description":"Increase damage",
 					"ability":"Additional damage",
 					"upgrade_description":"Increase damage",
@@ -423,6 +451,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -431,11 +460,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"IC6":{
 					"name":"Additional damage",
-					"order":7,
+					"order":16,
 					"description":"Increase damage",
 					"ability":"Additional damage",
 					"upgrade_description":"Increase damage",
@@ -446,6 +476,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -454,11 +485,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"IC7":{
 					"name":"Additional health",
-					"order":7,
+					"order":17,
 					"description":"Increase health",
 					"ability":"Additional health",
 					"upgrade_description":"Increase health",
@@ -469,6 +501,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -477,11 +510,12 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				},
 				"IC8":{
 					"name":"Additional health",
-					"order":7,
+					"order":18,
 					"description":"Increase health",
 					"ability":"Additional health",
 					"upgrade_description":"Increase health",
@@ -492,6 +526,7 @@ package
 						[72000000, 60 * 60 * 24], // Level 4
 						[288000000, 60 * 60 * 24], // Level 5
 						[1152000000, 60 * 60 * 24], // Level 6
+						[4608000000, 60 * 60 * 24], // Level 7
 					],
 					"effect":[
 						1, // Level 1
@@ -500,6 +535,7 @@ package
 						4, // Level 4
 						5, // Level 5
 						6, // Level 6
+						7, // Level 7
 					]
 				}
 			};
@@ -594,7 +630,7 @@ package
 					"errorString":"Not Unlocked"
 				};
 			}
-			if(Boolean(GLOBAL.player.m_upgrades[param1]) && GLOBAL.player.m_upgrades[param1].powerup == 6)
+			if(Boolean(GLOBAL.player.m_upgrades[param1]) && GLOBAL.player.m_upgrades[param1].powerup == 7)
 			{
 				return {
 					"error":true,

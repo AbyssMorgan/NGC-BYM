@@ -187,7 +187,7 @@ package com.monsters.effects
 				_loc2_ = 0;
 				while(_loc2_ < _loc3_)
 				{
-					if(Boolean(this.targets[_loc2_][0]._visible) && !this.targets[_loc2_][0].dead)
+					if(!this.targets[_loc2_][0].dead)
 					{
 						if(this.targets[_loc2_][0] is MonsterBase)
 						{

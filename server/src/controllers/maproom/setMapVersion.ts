@@ -10,6 +10,25 @@ import { MapRoomVersion } from "../../enums/MapRoom.js";
 import { Status } from "../../enums/StatusCodes.js";
 import { joinNewWorldMap } from "../../services/maproom/v3/joinNewWorldMap.js";
 import { Maproom } from "../../models/maproom.model.js";
+import { EnumYardType } from "../../enums/EnumYardType.js";
+import { Save } from "../../models/save.model.js";
+
+const isInHealthyMapRoom3World = async (user: User, save: Save) => {
+  if (save.mapversion !== MapRoomVersion.V3 || !save.worldid) return false;
+
+  await postgres.em.populate(save, ["cell", "cell.world"]);
+
+  const cell = save.cell;
+  return Boolean(
+    cell &&
+      cell.map_version === MapRoomVersion.V3 &&
+      cell.base_type === EnumYardType.PLAYER &&
+      cell.uid === user.userid &&
+      cell.baseid === save.baseid &&
+      cell.world.uuid === save.worldid &&
+      cell.world.map_version === MapRoomVersion.V3
+  );
+};
 
 /**
  * Schema for validating the request body when setting the map version.
@@ -36,37 +55,40 @@ export const setMapVersion: KoaController = async (ctx) => {
   const save = user.save!;
 
   const { version } = SetMapVersionSchema.parse(ctx.request.body);
+  const alreadyInHealthyV3World = await isInHealthyMapRoom3World(user, save);
 
-  switch (version) {
-    case MapRoomVersion.NONE:
-      await leaveWorld(user, save);
-      save.mapversion = MapRoomVersion.V1;
-      break;
+  if (!alreadyInHealthyV3World) {
+    switch (version) {
+      case MapRoomVersion.NONE:
+        await leaveWorld(user, save);
+        save.mapversion = MapRoomVersion.V1;
+        break;
 
-    case MapRoomVersion.V1:
-      save.mapversion = MapRoomVersion.V1;
-      break;
+      case MapRoomVersion.V1:
+        save.mapversion = MapRoomVersion.V1;
+        break;
 
-    case MapRoomVersion.V2: {
-      if (save.mapversion === MapRoomVersion.V3) break;
-      await joinOrCreateWorld(user, save);
-      save.mr2upgraded = true;
-      save.mapversion = MapRoomVersion.V2;
-      const maproom1 = await postgres.em.findOne(Maproom, { userid: user.userid });
-      if (maproom1) postgres.em.remove(maproom1);
-      break;
+      case MapRoomVersion.V2: {
+        if (save.mapversion === MapRoomVersion.V3) break;
+        await joinOrCreateWorld(user, save);
+        save.mr2upgraded = true;
+        save.mapversion = MapRoomVersion.V2;
+        const maproom1 = await postgres.em.findOne(Maproom, { userid: user.userid });
+        if (maproom1) postgres.em.remove(maproom1);
+        break;
+      }
+
+      case MapRoomVersion.V3:
+        await joinNewWorldMap(user, save);
+        save.mr2upgraded = true;
+        save.mapversion = MapRoomVersion.V3;
+        const maproom1 = await postgres.em.findOne(Maproom, { userid: user.userid });
+        if (maproom1) postgres.em.remove(maproom1);
+        break;
     }
-
-    case MapRoomVersion.V3:
-      await joinNewWorldMap(user, save);
-	  save.mr2upgraded = true;
-      save.mapversion = MapRoomVersion.V3;
-      const maproom1 = await postgres.em.findOne(Maproom, { userid: user.userid });
-      if (maproom1) postgres.em.remove(maproom1);
-      break;
+    postgres.em.persist(save);
+    await postgres.em.flush();
   }
-  postgres.em.persist(save);
-  await postgres.em.flush();
 
   const filteredSave = FilterFrontendKeys(save);
 

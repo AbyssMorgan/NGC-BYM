@@ -102,8 +102,12 @@ package
       protected var _upgradeTimerLabel:Sprite;
 		
       protected var _upgradeTimerText:TextField;
+
+      protected var _upgradeTimerTitle:TextField;
 		
       protected var _upgradeTimerValue:int = int.MIN_VALUE;
+
+      protected var _upgradeTimerTitleValue:String = "";
 		
 		public var _position:Point;
 		
@@ -1798,7 +1802,7 @@ package
       {
       }
 
-      protected function UpdateUpgradeTimerLabel(param1:int) : void
+      protected function UpdateUpgradeTimerLabel(param1:int, param2:String) : void
       {
          if(param1 <= 0)
          {
@@ -1807,6 +1811,7 @@ package
                this._upgradeTimerLabel.visible = false;
             }
             this._upgradeTimerValue = int.MIN_VALUE;
+            this._upgradeTimerTitleValue = "";
             return;
          }
          if(!this._upgradeTimerLabel)
@@ -1817,13 +1822,23 @@ package
             this._upgradeTimerText = new TextField();
             this._upgradeTimerText.defaultTextFormat = new TextFormat("Arial",12,16777215,true,null,null,null,null,TextFormatAlign.CENTER);
             this._upgradeTimerText.width = 180;
-            this._upgradeTimerText.height = 24;
+            this._upgradeTimerText.height = 20;
             this._upgradeTimerText.x = -90;
-            this._upgradeTimerText.y = -60;
+            this._upgradeTimerText.y = -58;
             this._upgradeTimerText.selectable = false;
             this._upgradeTimerText.mouseEnabled = false;
             this._upgradeTimerText.filters = [new DropShadowFilter(2,45,0,1,3,3,2)];
             this._upgradeTimerLabel.addChild(this._upgradeTimerText);
+            this._upgradeTimerTitle = new TextField();
+            this._upgradeTimerTitle.defaultTextFormat = new TextFormat("Arial",12,16777215,true,null,null,null,null,TextFormatAlign.CENTER);
+            this._upgradeTimerTitle.width = 240;
+            this._upgradeTimerTitle.height = 20;
+            this._upgradeTimerTitle.x = -120;
+            this._upgradeTimerTitle.y = -78;
+            this._upgradeTimerTitle.selectable = false;
+            this._upgradeTimerTitle.mouseEnabled = false;
+            this._upgradeTimerTitle.filters = [new DropShadowFilter(2,45,0,1,3,3,2)];
+            this._upgradeTimerLabel.addChild(this._upgradeTimerTitle);
             if(BYMConfig.instance.RENDERER_ON)
             {
                MAP._BUILDINGTOPS.addChild(this._upgradeTimerLabel);
@@ -1842,7 +1857,12 @@ package
          if(this._upgradeTimerValue != param1)
          {
             this._upgradeTimerValue = param1;
-            this._upgradeTimerText.text = GLOBAL.ToTime(param1);
+            this._upgradeTimerText.text = GLOBAL.ToTime(param1, true);
+         }
+         if(this._upgradeTimerTitleValue != param2)
+         {
+            this._upgradeTimerTitleValue = param2;
+            this._upgradeTimerTitle.text = param2;
          }
       }
       
@@ -3851,6 +3871,7 @@ package
        }
        this._upgradeTimerLabel = null;
        this._upgradeTimerText = null;
+         this._upgradeTimerTitle = null;
          this.removeListeners();
          if(this._mcHit)
          {

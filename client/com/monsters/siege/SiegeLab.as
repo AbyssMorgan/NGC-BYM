@@ -2,6 +2,7 @@ package com.monsters.siege
 {
    import com.cc.utils.SecNum;
    import com.monsters.siege.weapons.SiegeWeapon;
+   import flash.events.Event;
    
    public class SiegeLab extends SiegeBuilding
    {
@@ -189,6 +190,15 @@ package com.monsters.siege
             return STORE.GetTimeCost(UpgradeTimeLeft(_loc2_));
          }
          return _loc2_.instantUpgradeCost;
+      }
+
+      override public function TickFast(param1:Event = null) : void
+      {
+         super.TickFast(param1);
+         var weapon:SiegeWeapon = upgradingWeapon;
+         var remainingTime:int = weapon ? UpgradeTimeLeft(weapon) : 0;
+         var upgradeTitle:String = weapon ? weapon.name + " Lv " + (weapon.level + 1) : "";
+         UpdateUpgradeTimerLabel(remainingTime,upgradeTitle);
       }
       
       public function HasEnoughShinyToUpgrade(param1:SiegeWeapon) : Boolean

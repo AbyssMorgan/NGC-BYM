@@ -1511,97 +1511,67 @@ package
          }
       }
 
-      public static function ToTime(totalSeconds:int, includeDays:Boolean = false, includeHours:Boolean = true, includeMinutes:Boolean = true, includeSeconds:Boolean = false):String
-      {
-         var days:int = 0;
-         var hours:int = 0;
-         var minutes:int = 0;
-         var seconds:int = 0;
-         if (totalSeconds < 0)
-         {
-            totalSeconds = 0;
-         }
-         if (totalSeconds >= 86400)
-         {
-            days = Math.floor(totalSeconds / 86400);
-            totalSeconds -= days * 86400;
-         }
-         if (totalSeconds >= 3600)
-         {
-            hours = Math.floor(totalSeconds / 3600);
-            totalSeconds -= hours * 3600;
-         }
-         if (totalSeconds >= 60)
-         {
-            minutes = Math.floor(totalSeconds / 60);
-            totalSeconds -= minutes * 60;
-         }
-         seconds = totalSeconds;
-         var formattedDuration:String = "";
-         if (includeDays)
-         {
-            if (days)
-            {
-               formattedDuration = days + KEYS.Get("global_days_short") + " ";
-            }
-            if (Boolean(hours) || Boolean(days) || includeSeconds)
-            {
-               formattedDuration += DoubleDigit(hours) + KEYS.Get("global_hours_short") + " ";
-            }
-            if (Boolean(minutes) || Boolean(hours) || Boolean(days) || includeSeconds)
-            {
-               formattedDuration += DoubleDigit(minutes) + KEYS.Get("global_minutes_short") + " ";
-            }
-            if (includeHours || days + hours + minutes == 0 || includeSeconds)
-            {
-               formattedDuration += DoubleDigit(seconds) + KEYS.Get("global_seconds_short");
-            }
-         }
-         else
-         {
-            if (days)
-            {
-               if (days > 1)
-               {
-                  formattedDuration += days + KEYS.Get("global_days") + " ";
-               }
-               else
-               {
-                  formattedDuration += days + KEYS.Get("global_day") + " ";
-               }
-            }
-            if (Boolean(hours) || Boolean(days) || includeSeconds)
-            {
-               if (hours > 1)
-               {
-                  formattedDuration += hours + KEYS.Get("global_hours") + " ";
-               }
-               else
-               {
-                  formattedDuration += hours + KEYS.Get("global_hour") + " ";
-               }
-            }
-            if (Boolean(minutes) || Boolean(hours) || Boolean(days) || includeSeconds)
-            {
-               if (minutes > 1)
-               {
-                  formattedDuration += minutes + KEYS.Get("global_minutes") + " ";
-               }
-               else
-               {
-                  formattedDuration += minutes + KEYS.Get("global_minute") + " ";
-               }
-            }
-            if (minutes > 0 || hours > 0 || days == 0 || includeSeconds)
-            {
-               if (seconds > 0 && (includeHours || days + hours + minutes == 0))
-               {
-                  formattedDuration += dd(seconds) + KEYS.Get("global_seconds_short");
-               }
-            }
-         }
-         return formattedDuration;
-      }
+		public static function ToTime(totalSeconds:int, includeDays:Boolean = false, includeHours:Boolean = true, includeMinutes:Boolean = true, includeSeconds:Boolean = false):String
+		{
+			var days:int = 0;
+			var hours:int = 0;
+			var minutes:int = 0;
+			var seconds:int = 0;
+
+			if (totalSeconds < 0)
+			{
+				totalSeconds = 0;
+			}
+
+			if (totalSeconds >= 86400)
+			{
+				days = Math.floor(totalSeconds / 86400);
+				totalSeconds -= days * 86400;
+			}
+
+			if (totalSeconds >= 3600)
+			{
+				hours = Math.floor(totalSeconds / 3600);
+				totalSeconds -= hours * 3600;
+			}
+
+			if (totalSeconds >= 60)
+			{
+				minutes = Math.floor(totalSeconds / 60);
+				totalSeconds -= minutes * 60;
+			}
+
+			seconds = totalSeconds;
+
+			var formattedDuration:String = "";
+			var hasDays:Boolean = days > 0;
+			var hasHours:Boolean = hasDays || hours > 0;
+			var hasMinutes:Boolean = hasHours || minutes > 0;
+
+			if (hasDays && includeDays)
+			{
+				formattedDuration += days + KEYS.Get("global_days_short") + " ";
+			}
+
+			if (hasHours && includeHours)
+			{
+				formattedDuration += DoubleDigit(hours) + KEYS.Get("global_hours_short") + " ";
+			}
+
+			if (hasMinutes && includeMinutes)
+			{
+				formattedDuration += DoubleDigit(minutes) + KEYS.Get("global_minutes_short") + " ";
+			}
+
+			if (includeSeconds)
+			{
+				formattedDuration += DoubleDigit(seconds) + KEYS.Get("global_seconds_short");
+			}
+			
+
+			return formattedDuration;
+		}
+
 
       public static function ToTimeVague(param1:int):String
       {

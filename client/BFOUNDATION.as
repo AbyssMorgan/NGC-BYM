@@ -31,9 +31,13 @@ package
 	import flash.events.Event;
 	import flash.events.MouseEvent;
 	import flash.filters.ColorMatrixFilter;
+   import flash.filters.DropShadowFilter;
 	import flash.geom.Matrix;
 	import flash.geom.Point;
 	import flash.geom.Rectangle;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
+   import flash.text.TextFormatAlign;
 	import flash.utils.getTimer;
 	
 	public class BFOUNDATION extends GameObject
@@ -94,6 +98,12 @@ package
 		public var _spriteAlert:Sprite;
 		
 		public var _mcAlert:DisplayObject;
+		
+      protected var _upgradeTimerLabel:Sprite;
+		
+      protected var _upgradeTimerText:TextField;
+		
+      protected var _upgradeTimerValue:int = int.MIN_VALUE;
 		
 		public var _position:Point;
 		
@@ -1486,6 +1496,10 @@ package
             }
          }
          this.AnimFrame();
+         if(this._type == 26)
+         {
+            GLOBAL.RegisterTickFastTarget(this);
+         }
       }
       
       protected function setupImage(param1:uint, param2:String, param3:BuildingAssetContainer, param4:Object, param5:BitmapData, param6:Number) : void
@@ -1782,6 +1796,54 @@ package
       
       public function TickFast(param1:Event = null) : void
       {
+      }
+
+      protected function UpdateUpgradeTimerLabel(param1:int) : void
+      {
+         if(param1 <= 0)
+         {
+            if(this._upgradeTimerLabel)
+            {
+               this._upgradeTimerLabel.visible = false;
+            }
+            this._upgradeTimerValue = int.MIN_VALUE;
+            return;
+         }
+         if(!this._upgradeTimerLabel)
+         {
+            this._upgradeTimerLabel = new Sprite();
+            this._upgradeTimerLabel.mouseEnabled = false;
+            this._upgradeTimerLabel.mouseChildren = false;
+            this._upgradeTimerText = new TextField();
+            this._upgradeTimerText.defaultTextFormat = new TextFormat("Arial",12,16777215,true,null,null,null,null,TextFormatAlign.CENTER);
+            this._upgradeTimerText.width = 180;
+            this._upgradeTimerText.height = 24;
+            this._upgradeTimerText.x = -90;
+            this._upgradeTimerText.y = -60;
+            this._upgradeTimerText.selectable = false;
+            this._upgradeTimerText.mouseEnabled = false;
+            this._upgradeTimerText.filters = [new DropShadowFilter(2,45,0,1,3,3,2)];
+            this._upgradeTimerLabel.addChild(this._upgradeTimerText);
+            if(BYMConfig.instance.RENDERER_ON)
+            {
+               MAP._BUILDINGTOPS.addChild(this._upgradeTimerLabel);
+            }
+            else
+            {
+               _mc.addChild(this._upgradeTimerLabel);
+            }
+         }
+         this._upgradeTimerLabel.visible = true;
+         if(BYMConfig.instance.RENDERER_ON)
+         {
+            this._upgradeTimerLabel.x = _mc.x;
+            this._upgradeTimerLabel.y = _mc.y;
+         }
+         if(this._upgradeTimerValue != param1)
+         {
+            this._upgradeTimerValue = param1;
+            this._upgradeTimerText.text = GLOBAL.ToTime(param1);
+         }
       }
       
       public function TickAttack() : void
@@ -3783,6 +3845,12 @@ package
             _mc.removeEventListener(MouseEvent.MOUSE_DOWN,MAP.Click);
          }
          GLOBAL.UnregisterTickFastTarget(this);
+       if(this._upgradeTimerLabel && this._upgradeTimerLabel.parent)
+       {
+         this._upgradeTimerLabel.parent.removeChild(this._upgradeTimerLabel);
+       }
+       this._upgradeTimerLabel = null;
+       this._upgradeTimerText = null;
          this.removeListeners();
          if(this._mcHit)
          {

@@ -15,6 +15,7 @@ package buildings.inferno {
 			"tutstage":200,
 			"sale":0,
 			"description":"bi_academy_desc",
+			"cls":BUILDING26,
 			"costs":[
 				{"r1":new SecNum(100000), "r2":new SecNum(100000), "r3":new SecNum(0), "r4":new SecNum(0), "time":new SecNum(10800), "re":[[14,1,3],[8,1,2]]},
 				{"r1":new SecNum(250000), "r2":new SecNum(250000), "r3":new SecNum(0), "r4":new SecNum(0), "time":new SecNum(21600), "re":[[14,1,4],[8,1,3]]},

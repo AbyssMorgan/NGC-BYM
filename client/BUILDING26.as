@@ -41,6 +41,9 @@ package
       override public function TickFast(param1:Event = null) : void
       {
          super.TickFast(param1);
+         var upgrade:Object = GLOBAL.player && GLOBAL.player.m_upgrades ? GLOBAL.player.m_upgrades[_upgrading] : null;
+         var remainingTime:int = _upgrading && upgrade && upgrade.time ? upgrade.time.Get() - GLOBAL.Timestamp() : 0;
+         UpdateUpgradeTimerLabel(remainingTime);
          if(_upgrading && GLOBAL._render && _countdownBuild.Get() + _countdownUpgrade.Get() == 0)
          {
             if(GLOBAL._render && _animLoaded && _countdownBuild.Get() + _countdownUpgrade.Get() == 0)

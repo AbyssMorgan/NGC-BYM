@@ -66,16 +66,16 @@ package com.monsters.siege.weapons
 				12500, // Level 8
 				17000, // Level 9
 				23500, // Level 10
-				32485, // Level 11
-				44906, // Level 12
-				62076, // Level 13
-				85811, // Level 14
-				118621, // Level 15
-				163976, // Level 16
-				226673, // Level 17
-				313343, // Level 18
-				433150, // Level 19
-				598766, // Level 20
+				30000, // Level 11
+				40000, // Level 12
+				50000, // Level 13
+				60000, // Level 14
+				70000, // Level 15
+				80000, // Level 16
+				90000, // Level 17
+				100000, // Level 18
+				110000, // Level 19
+				120000, // Level 20
 			], 1));
 			addProperty(RANGE,new SiegeWeaponProperty([
 				250, // Level 1
@@ -88,16 +88,16 @@ package com.monsters.siege.weapons
 				410, // Level 8
 				440, // Level 9
 				480, // Level 10
-				524, // Level 11
-				571, // Level 12
-				623, // Level 13
-				680, // Level 14
-				742, // Level 15
-				809, // Level 16
-				883, // Level 17
-				963, // Level 18
-				1050, // Level 19
-				1146, // Level 20
+				500, // Level 11
+				540, // Level 12
+				580, // Level 13
+				620, // Level 14
+				660, // Level 15
+				700, // Level 16
+				750, // Level 17
+				800, // Level 18
+				850, // Level 19
+				900, // Level 20
 			], 2));
 			addProperty(DURATION,new SiegeWeaponProperty([
 				10, // Level 1
@@ -286,16 +286,22 @@ package com.monsters.siege.weapons
 			var _loc5_:int = 0;
 			var _loc6_:* = undefined;
 			var _loc1_:Point = new Point(this.x,this.y);
-			var _loc2_:Array = this.getDefendingCreepsInRange();
+			var _loc2_:Array = [];
 			var _loc3_:Vector.<Object> = InstanceManager.getInstancesByClass(BFOUNDATION);
+
+			// Dagame for monsters
+			Targeting.DealLinearAEDamage(_loc1_, range, this.damage, this.getDefendingCreepsInRange());
+
+			// Damage for buildings
 			for each(_loc4_ in _loc3_)
 			{
-				if(_loc4_ is BMUSHROOM === false && GLOBAL.QuickDistance(_loc1_,new Point(_loc4_.x,_loc4_.y)) < range * 0.65)
+				if(_loc4_ is BMUSHROOM === false && GLOBAL.QuickDistance(_loc1_,new Point(_loc4_.x,_loc4_.y)) < (range * 0.25))
 				{
 					_loc2_.push(_loc4_);
 				}
 			}
-			Targeting.DealLinearAEDamage(_loc1_,range,this.damage,_loc2_);
+			Targeting.DealLinearAEDamage(_loc1_, range, this.damage * 0.25, _loc2_);
+
 			_loc5_ = int(this._attractedCreeps.length - 1);
 			while(_loc5_ >= 0)
 			{

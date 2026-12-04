@@ -57,6 +57,7 @@ package com.monsters.siege
       private const _PREVIEW_HEIGHT:int = 175;
       
       private const _DOES_PLAY_VIDEO:Boolean = true;
+      private static const MAX_LEVEL_STARS:int = 10;
       
       public function SiegeBuildingPopup(param1:String, param2:String = null)
       {
@@ -380,7 +381,7 @@ package com.monsters.siege
             if(_loc5_.tDescription.visible)
             {
                _loc2_ = 0;
-               while(_loc2_ < SiegeWeapon.MAX_LEVEL)
+               while(_loc2_ < MAX_LEVEL_STARS)
                {
                   (_loc5_["star" + (_loc2_ + 1)] as MovieClip).visible = false;
                   _loc2_++;
@@ -389,9 +390,9 @@ package com.monsters.siege
             else
             {
                _loc2_ = 0;
-               while(_loc2_ < SiegeWeapon.MAX_LEVEL)
+               while(_loc2_ < MAX_LEVEL_STARS)
                {
-                  (_loc8_ = _loc5_["star" + (_loc2_ + 1)]).gotoAndStop(_loc2_ < param1[_loc3_].level ? "on" : "off");
+                  (_loc8_ = _loc5_["star" + (_loc2_ + 1)]).gotoAndStop(_loc2_ < Math.floor(param1[_loc3_].level * MAX_LEVEL_STARS / SiegeWeapon.MAX_LEVEL) ? "on" : "off");
                   _loc8_.visible = true;
                   _loc2_++;
                }
@@ -500,18 +501,7 @@ package com.monsters.siege
                {
                   this._statBars[_loc2_].mcBar.width = _loc1_[_loc2_].getProgressForLevel(this._currentWeapon.level) * this._maxStatBarWidth;
                   _loc3_ = _loc1_[_loc2_].getValueForLevel(this._currentWeapon.level);
-                  if((_loc4_ = _loc1_[_loc2_].getValueForLevel(this._currentWeapon.level + 1) - _loc3_) < 0)
-                  {
-                     this._statBarTexts[_loc2_].htmlText = GLOBAL.FormatNumber(_loc3_) + " (" + GLOBAL.FormatNumber(_loc4_) + ")";
-                  }
-                  else if(_loc4_ > 0)
-                  {
-                     this._statBarTexts[_loc2_].htmlText = GLOBAL.FormatNumber(_loc3_) + " (+" + GLOBAL.FormatNumber(_loc4_) + ")";
-                  }
-                  else
-                  {
-                     this._statBarTexts[_loc2_].htmlText = GLOBAL.FormatNumber(_loc3_);
-                  }
+                  this._statBarTexts[_loc2_].htmlText = GLOBAL.FormatNumber(_loc3_);
                   this._statBars[_loc2_].mcBar2.width = _loc1_[_loc2_].getProgressForLevel(this._currentWeapon.level + 1) * this._maxStatBarWidth;
                }
             }

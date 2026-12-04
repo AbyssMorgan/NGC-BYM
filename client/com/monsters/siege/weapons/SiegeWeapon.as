@@ -16,7 +16,7 @@ package com.monsters.siege.weapons
       
       public static const DURABILITY:String = "siegeWeaponDurability";
       
-      public static const MAX_LEVEL:int = 10;
+      public static const MAX_LEVEL:int = 20;
       
       private static const _IMAGE_FOLDER_URL:String = "buttons/siege/";
       

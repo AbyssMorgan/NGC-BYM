@@ -152,7 +152,6 @@ package
       override public function Constructed() : void
       {
          GLOBAL._bMap = this;
-        //  new URLLoaderApi().load(GLOBAL._mapURL + "setmapversion", [["version", 1]], null, null);
 		 MapRoomManager.instance.UpgradeToMapRoom3();
          super.Constructed();
       }

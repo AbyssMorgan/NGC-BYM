@@ -93,20 +93,48 @@ package
 		
 		private function downBomb(param1:CATAPULTITEM) : Function
 		{
-			var b:CATAPULTITEM = param1, pop:Object = this;
+			var b:CATAPULTITEM = param1, pop:CATAPULTPOPUP = this;
 			return function(param1:MouseEvent):void
 			{
 				if(b.Enabled)
 				{
 					param1.stopImmediatePropagation();
-					pop._enableTime = (new Date()).getTime() + 500;
-					Hide();
-					ResourceBombs._bombid = b._bombid;
-					_imageContainer.txtName.htmlText = "<font color=\"#FF0000\">Cancel</font>";
-					Update();
-					Fire(param1);
+					pop.selectBomb(b);
 				}
 			};
+		}
+
+		public function SelectBomb(param1:String) : Boolean
+		{
+			var item:CATAPULTITEM = null;
+			if(!GLOBAL.isInAttackMode || !this._items || !this._t)
+			{
+				return false;
+			}
+			for each(item in this._items)
+			{
+				if(item._bombid == param1)
+				{
+					return this.selectBomb(item);
+				}
+			}
+			return false;
+		}
+
+		private function selectBomb(param1:CATAPULTITEM) : Boolean
+		{
+			param1.Update();
+			if(!param1.Enabled)
+			{
+				return false;
+			}
+			this._enableTime = (new Date()).getTime() + 500;
+			this.Hide();
+			ResourceBombs._bombid = param1._bombid;
+			_imageContainer.txtName.htmlText = "<font color=\"#FF0000\">Cancel</font>";
+			this.Update();
+			this.Fire();
+			return true;
 		}
 		
 		private function hideBomb(param1:CATAPULTITEM) : Function

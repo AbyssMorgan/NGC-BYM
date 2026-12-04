@@ -37,7 +37,7 @@ package
       {
          this._props = ResourceBombs._bombs[param1];
          this._bombid = param1;
-         _txtMC._tA.htmlText = "<b>" + this._props.name + "</b>";
+         _txtMC._tA.htmlText = "<b>" + this._props.key + "</b>";
          this._image = new Sprite();
          addChild(this._image);
          this._popup = new bubblepopup3();

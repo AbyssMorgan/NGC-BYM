@@ -1217,6 +1217,10 @@ package com.monsters.monsters
 			{
 				for each(building in BASE._buildingsTowers)
 				{
+					if(building.isJard)
+					{
+						continue;
+					}
 					if(building._type == 144 && building.health > 0){
 						checkTarget(building);
 					}
@@ -1280,13 +1284,13 @@ package com.monsters.monsters
 			{
 				for each(building in BASE._buildingsMain)
 				{
-					if(building._type == 144 && building.health > 0){
+					if(building._type == 144 && building.health > 0 && !building.isJard){
 						if(this._targetGroup != 4)
 						{
 							this._targetGroup = 1;
 						}
 						checkTarget(building);
-					} else if(building._class != "decoration" && building._class != "immovable" && building.health > 0 && building._class != "enemy"){
+					} else if(building._class != "decoration" && building._class != "immovable" && building.health > 0 && building._class != "enemy" && !building.isJard){
 						if(this._targetGroup != 4)
 						{
 							this._targetGroup = 1;
@@ -1505,6 +1509,13 @@ package com.monsters.monsters
          }
          else
          {
+			if(targetBuilding && targetBuilding.isJard && this._behaviour == k_sBHVR_ATTACK)
+			{
+				this._looking = false;
+				this.loseTarget();
+				this.findTarget(this._targetGroup);
+				return;
+			}
             moveToTarget = false;
             if(waypoints.length < this._waypoints.length)
             {

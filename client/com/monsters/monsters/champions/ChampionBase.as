@@ -837,6 +837,13 @@ package com.monsters.monsters.champions
          }
          else
          {
+         if(param2 && param2.isJard && _behaviour == GLOBAL.e_BASE_MODE.ATTACK)
+         {
+            _looking = false;
+            loseTarget();
+            this.findTarget();
+            return;
+         }
             _loc4_ = false;
             if(param1.length < _waypoints.length)
             {

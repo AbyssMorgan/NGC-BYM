@@ -90,7 +90,7 @@ package buildings.cls
 			this.Props();
 		}
 
-		public function get isJard() : Boolean
+		override public function get isJard() : Boolean
 		{
 			return false;
 		}

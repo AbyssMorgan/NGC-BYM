@@ -317,7 +317,7 @@ package
 			return false;
 		}
 		
-		public function get isJard() : Boolean
+		override public function get isJard() : Boolean
 		{
 			return Boolean(this._jarHealth);
 		}

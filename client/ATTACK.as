@@ -289,7 +289,7 @@ package
 			_loc11_ = InstanceManager.getInstancesByClass(BFOUNDATION);
 			for each(_loc12_ in _loc11_)
 			{
-				if(_loc12_ is BMUSHROOM === false && _loc12_._class != "wall" && _loc12_._class != "trap" && _loc12_._class != "enemy" && _loc12_._class != "decoration" && _loc12_._class != "cage" && _loc12_.health > 0)
+				if(_loc12_ is BMUSHROOM === false && _loc12_._class != "wall" && _loc12_._class != "trap" && _loc12_._class != "enemy" && _loc12_._class != "decoration" && _loc12_._class != "cage" && _loc12_.health > 0 && !_loc12_.isJard)
 				{
 					_loc10_ = true;
 					break;
@@ -1158,13 +1158,13 @@ package
 			var _loc6_:Vector.<Object> = InstanceManager.getInstancesByClass(BFOUNDATION);
 			for each(_loc7_ in _loc6_)
 			{
-				if(_loc7_._class != "wall" && (_loc7_._class == "trap" && _loc7_._class == "enemy" && _loc7_._fired) === false && (_loc7_._type == 53 && _loc7_._expireTime < GLOBAL.Timestamp()) === false)
+				if(_loc7_._class != "wall" && (_loc7_._class == "trap" && _loc7_._class == "enemy" && _loc7_._fired) === false && (_loc7_._type == 53 && _loc7_._expireTime < GLOBAL.Timestamp()) === false && !_loc7_.isJard)
 				{
 				_loc4_ += _loc7_.health;
 				_loc5_ += _loc7_.maxHealth;
 				}
 			}
-			_loc2_ = 100 - 100 / _loc5_ * _loc4_;
+			_loc2_ = _loc5_ > 0 ? 100 - 100 / _loc5_ * _loc4_ : 100;
 			if(MapRoomManager.instance.isInMapRoom3 && !_loc3_ && !BASE.isInfernoMainYardOrOutpost)
 			{
 				EndBForMapRoom3();
@@ -1352,13 +1352,13 @@ package
 			var _loc2_:Vector.<Object> = InstanceManager.getInstancesByClass(BFOUNDATION);
 			for each(_loc5_ in _loc2_)
 			{
-				if(_loc5_._class != "wall" && (_loc5_._class == "trap" && _loc5_._class == "enemy" && _loc5_._fired) === false && (_loc5_._type == 53 && _loc5_._expireTime < GLOBAL.Timestamp()) === false)
+				if(_loc5_._class != "wall" && (_loc5_._class == "trap" && _loc5_._class == "enemy" && _loc5_._fired) === false && (_loc5_._type == 53 && _loc5_._expireTime < GLOBAL.Timestamp()) === false && !_loc5_.isJard)
 				{
 					_loc4_ += _loc5_.health;
 					_loc3_ += _loc5_.maxHealth;
 				}
 			}
-			return param1 - _loc4_ / _loc3_ * param1;
+			return _loc3_ > 0 ? param1 - _loc4_ / _loc3_ * param1 : param1;
 		}
 	}
 }

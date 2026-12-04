@@ -485,7 +485,7 @@ package
 					}
 					else
 					{
-						if(buildingData is BWALL === false && buildingData is BTRAP === false && buildingData is BDECORATION === false)
+						if(buildingData is BWALL === false && buildingData is BTRAP === false && buildingData is BDECORATION === false && buildingData.isJard == false)
 						{
 							if(BASE.isMainYardOrInfernoMainYard && (GLOBAL.mode == GLOBAL.e_BASE_MODE.BUILD || GLOBAL.mode == GLOBAL.e_BASE_MODE.IBUILD))
 							{
@@ -510,7 +510,7 @@ package
 					}
 				}
 			}
-			BASE._percentDamaged = Math.max(0, Math.ceil((1 - (s_totalBuildingHP / s_totalBuildingMaxHP)) * 100));
+         BASE._percentDamaged = s_totalBuildingMaxHP > 0 ? Math.max(0, Math.ceil((1 - (s_totalBuildingHP / s_totalBuildingMaxHP)) * 100)) : 100;
 			saveData[2] = hashString;
 			return saveData;
 		}
@@ -4520,6 +4520,11 @@ package
       public function StartProduction() : void
       {
       }
+
+		public function get isJard() : Boolean
+		{
+			return false;
+		}
       
       protected function onEnterFrame(param1:Event) : void
       {

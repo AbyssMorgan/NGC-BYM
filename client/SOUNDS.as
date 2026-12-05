@@ -130,6 +130,9 @@ package {
 			"op_100":"op/BGM_4001.mp3",
 			"op_110":"op/BGM_2007.mp3",
 			"op_120":"op/BGM_6016.mp3",
+			"mi_100":"op/BGM_3060.mp3",
+			"mi_110":"op/BGM_3089.mp3",
+			"mi_120":"op/BGM_3084.mp3",
 			"op_christmas":"op/BGM_9026.mp3",
 			"op_halloween":"op/BGM_9014.mp3"
 		};
@@ -473,6 +476,17 @@ package {
 			} else if(wmid == EnumYardType.PUMPKIN_OUTPOST){
 				SOUNDS.PlayMusic("op_halloween", 0.5);
 				return;
+			} else if(wmid == EnumYardType.MIRANDA_OUTPOST){
+				if(level >= 120){
+					SOUNDS.PlayMusic("mi_120", 0.5);
+					return;
+				} else if(level >= 110){
+					SOUNDS.PlayMusic("mi_110", 0.5);
+					return;
+				} else if(level >= 100){
+					SOUNDS.PlayMusic("mi_100", 0.5);
+					return;
+				}
 			}
 			if(level >= 120){
 				SOUNDS.PlayMusic("op_120", 0.5);

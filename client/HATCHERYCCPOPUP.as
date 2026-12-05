@@ -116,10 +116,14 @@ package
                if(Boolean(GLOBAL.player.m_upgrades[_loc1_]) && GLOBAL.player.m_upgrades[_loc1_].level > 1)
                {
                   _loc12_.visible = true;
-				  if(GLOBAL.player.m_upgrades[_loc1_].level < 10){
-					_loc12_.tLevel.htmlText = "<b>" + GLOBAL.player.m_upgrades[_loc1_].level + "</b>";
+				  if(GLOBAL.player.m_upgrades[_loc1_].level == 12){
+					_loc12_.tLevel.htmlText = "<b>A</b>";
+				  } else if(GLOBAL.player.m_upgrades[_loc1_].level == 11){
+					_loc12_.tLevel.htmlText = "<b>B</b>";
+				  } else if(GLOBAL.player.m_upgrades[_loc1_].level == 10){
+					_loc12_.tLevel.htmlText = "<b>C</b>";
 				  } else {
-					_loc12_.tLevel.htmlText = "<b>X</b>";
+					_loc12_.tLevel.htmlText = "<b>" + GLOBAL.player.m_upgrades[_loc1_].level + "</b>";
 				  }
                }
                else

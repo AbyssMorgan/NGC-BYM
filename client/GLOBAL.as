@@ -43,7 +43,7 @@ package
    {
       public static var serverUrl:String = CONFIG::SERVER_URL;
 
-      public static var apiVersionSuffix:String = "ngc-v1.5.2";
+      public static var apiVersionSuffix:String = "ngc-v1.6.0";
 
       public static var connectionCounter:int;
 
@@ -1666,7 +1666,7 @@ package
 				return 5.0; // +500 % (Halloween 2026)
 			} else if(month == 11 && day >= 1 && day <= 8){
 				return 5.0; // +500 % (Halloween 2026)
-			} else if(month == 12 && day >= 6 && day <= 31){
+			} else if(month == 12 && day >= 5 && day <= 31){
 				return 20.0; // +2000 % (Christmas 2026)
 			}
 			if(dayOfWeek == 0 || dayOfWeek == 6){
@@ -1685,7 +1685,7 @@ package
 				return 0.10; // +10 % (Halloween 2026)
 			} else if(month == 11 && day >= 1 && day <= 8){
 				return 0.10; // +10 % (Halloween 2026)
-			} else if(month == 12 && day >= 6 && day <= 31){
+			} else if(month == 12 && day >= 5 && day <= 31){
 				return 0.15; // +15 % (Christmas 2026)
 			}
 			if(dayOfWeek == 0 || dayOfWeek == 6){

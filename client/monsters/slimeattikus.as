@@ -24,6 +24,8 @@ package monsters {
 				[34000000, 3600 * 120], // Level 8
 				[68000000, 3600 * 140], // Level 9
 				[136000000, 3600 * 160], // Level 10
+				[272000000, 3600 * 180], // Level 11
+				[544000000, 3600 * 200], // Level 12
 			],
 			"stream":["","","quests/monster17.png"],
 			"blocked":true,
@@ -39,6 +41,8 @@ package monsters {
 					1.70, // Level 8
 					1.80, // Level 9
 					1.90, // Level 10
+					2.00, // Level 11
+					2.10, // Level 12
 				],
 				"health":[
 					1700, // Level 1
@@ -51,6 +55,8 @@ package monsters {
 					2200, // Level 8
 					2300, // Level 9
 					2400, // Level 10
+					2500, // Level 11
+					2600, // Level 12
 				],
 				"damage":[
 					850, // Level 1
@@ -63,6 +69,8 @@ package monsters {
 					1800, // Level 8
 					2000, // Level 9
 					2200, // Level 10
+					2400, // Level 11
+					2600, // Level 12
 				],
 				"cTime":[
 					500, // Level 1
@@ -75,6 +83,8 @@ package monsters {
 					350, // Level 8
 					400, // Level 9
 					450, // Level 10
+					500, // Level 11
+					550, // Level 12
 				],
 				"cResource":[
 					27000, // Level 1
@@ -87,6 +97,8 @@ package monsters {
 					600000, // Level 8
 					1200000, // Level 9
 					2400000, // Level 10
+					4800000, // Level 11
+					9600000, // Level 12
 				],
 				"cStorage":[
 					40, // Level 1
@@ -106,6 +118,8 @@ package monsters {
 					5, // Level 8
 					5, // Level 9
 					6, // Level 10
+					7, // Level 11
+					8, // Level 12
 				],
 				"hTime":[
 					150, // Level 1
@@ -118,6 +132,8 @@ package monsters {
 					75, // Level 8
 					75, // Level 9
 					75, // Level 10
+					75, // Level 11
+					75, // Level 12
 				],
 				"hResource":[
 					8100, // Level 1
@@ -130,6 +146,8 @@ package monsters {
 					180000, // Level 8
 					360000, // Level 9
 					720000, // Level 10
+					1440000, // Level 11
+					2880000, // Level 12
 				]
 			}
 		};

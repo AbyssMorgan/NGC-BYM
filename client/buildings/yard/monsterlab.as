@@ -40,7 +40,7 @@ package buildings.yard {
 					"topdestroyed":["top.1.destroyed.png",new Point(-80,-10)],
 					"shadowdestroyed":["shadow.1.destroyed.jpg",new Point(-77,2)]
 				},
-				"1":{
+				"7":{
 					"anim":["anim.ngc.1.png",new Rectangle(-28,-30,54,48),32],
 					"anim2":["anim.ngc.2.png",new Rectangle(-66,26,33,31),5],
 					"anim3":["anim.ngc.3.png",new Rectangle(32,26,33,31),5],

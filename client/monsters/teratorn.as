@@ -25,6 +25,8 @@ package monsters {
 				[96000000, 3600 * 268], // Level 8
 				[192000000, 3600 * 312], // Level 9
 				[384000000, 3600 * 356], // Level 10
+				[768000000, 3600 * 400], // Level 11
+				[1536000000, 3600 * 444], // Level 12
 			],
 			"movement":"fly",
 			"antiGroundHeal":true,
@@ -45,6 +47,8 @@ package monsters {
 					4.25, // Level 8
 					4.50, // Level 9
 					4.75, // Level 10
+					5.00, // Level 11
+					5.25, // Level 12
 				],
 				"health":[
 					1600, // Level 1
@@ -57,6 +61,8 @@ package monsters {
 					5800, // Level 8
 					6600, // Level 9
 					7400, // Level 10
+					8200, // Level 11
+					9000, // Level 12
 				],
 				"damage":[
 					300, // Level 1
@@ -69,6 +75,8 @@ package monsters {
 					900, // Level 8
 					1000, // Level 9
 					1200, // Level 10
+					1400, // Level 11
+					1600, // Level 12
 				],
 				"cTime":[
 					1800, // Level 1
@@ -81,6 +89,8 @@ package monsters {
 					2640, // Level 8
 					2760, // Level 9
 					2880, // Level 10
+					3000, // Level 11
+					3120, // Level 12
 				],
 				"cResource":[
 					70000, // Level 1
@@ -93,6 +103,8 @@ package monsters {
 					1600000, // Level 8
 					3200000, // Level 9
 					6400000, // Level 10
+					12800000, // Level 11
+					25600000, // Level 12
 				],
 				"cStorage":[
 					70, // Level 1
@@ -112,6 +124,8 @@ package monsters {
 					792, // Level 8
 					828, // Level 9
 					864, // Level 10
+					900, // Level 11
+					936, // Level 12
 				],
 				"hResource":[
 					21000, // Level 1
@@ -124,6 +138,8 @@ package monsters {
 					480000, // Level 8
 					960000, // Level 9
 					1920000, // Level 10
+					3840000, // Level 11
+					7680000, // Level 12
 				]
 			}
 		};

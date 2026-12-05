@@ -24,6 +24,8 @@ package monsters {
 				[4096000, 3600 * 96], // Level 8
 				[8192000, 3600 * 108], // Level 9
 				[16384000, 3600 * 120], // Level 10
+				[32768000, 3600 * 132], // Level 11
+				[65536000, 3600 * 144], // Level 12
 			],
 			"movement":"fly",
 			"stream":["","","quests/monster16.png"],
@@ -49,6 +51,8 @@ package monsters {
 					3.25, // Level 8
 					3.50, // Level 9
 					3.75, // Level 10
+					4.00, // Level 11
+					4.25, // Level 12
 				],
 				"health":[
 					750, // Level 1
@@ -61,6 +65,8 @@ package monsters {
 					1100, // Level 8
 					1150, // Level 9
 					1200, // Level 10
+					1250, // Level 11
+					1300, // Level 12
 				],
 				"damage":[
 					-60, // Level 1
@@ -73,6 +79,8 @@ package monsters {
 					-130, // Level 8
 					-140, // Level 9
 					-150, // Level 10
+					-160, // Level 11
+					-170, // Level 12
 				],
 				"cTime":[
 					1200, // Level 1
@@ -88,6 +96,8 @@ package monsters {
 					360000, // Level 8
 					720000, // Level 9
 					1440000, // Level 10
+					2880000, // Level 11
+					5760000, // Level 12
 				],
 				"cStorage":[
 					60, // Level 1
@@ -110,6 +120,8 @@ package monsters {
 					108000, // Level 8
 					216000, // Level 9
 					432000, // Level 10
+					864000, // Level 11
+					1728000, // Level 12
 				]
 			}
 		};

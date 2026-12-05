@@ -24,6 +24,8 @@ package monsters {
 				[112000000, 3600 * 96], // Level 8
 				[224000000, 3600 * 108], // Level 9
 				[448000000, 3600 * 120], // Level 10
+				[896000000, 3600 * 132], // Level 11
+				[1792000000, 3600 * 144], // Level 12
 			],
 			"stream":["","","quests/monster19.png"],
 			"antiHeal":true,
@@ -47,6 +49,8 @@ package monsters {
 					3.00, // Level 8
 					3.20, // Level 9
 					3.50, // Level 10
+					3.80, // Level 11
+					4.10, // Level 12
 				],
 				"health":[
 					28000, // Level 1
@@ -59,6 +63,8 @@ package monsters {
 					44000, // Level 8
 					48000, // Level 9
 					52000, // Level 10
+					56000, // Level 11
+					60000, // Level 12
 				],
 				"damage":[
 					-170, // Level 1
@@ -71,6 +77,8 @@ package monsters {
 					-310, // Level 8
 					-330, // Level 9
 					-350, // Level 10
+					-370, // Level 11
+					-390, // Level 12
 				],
 				"cTime":[
 					4500, // Level 1
@@ -86,6 +94,8 @@ package monsters {
 					6000000, // Level 8
 					9000000, // Level 9
 					12000000, // Level 10
+					15000000, // Level 11
+					18000000, // Level 12
 				],
 				"cStorage":[
 					60, // Level 1
@@ -108,6 +118,8 @@ package monsters {
 					1.70, // Level 8
 					1.80, // Level 9
 					1.90, // Level 10
+					2, // Level 11
+					2.1, // Level 12
 				],
 				"zombieDamageMultiplier":[
 					1.00, // Level 1
@@ -120,6 +132,8 @@ package monsters {
 					1.70, // Level 8
 					1.80, // Level 9
 					1.90, // Level 10
+					2, // Level 11
+					2.1, // Level 12
 				],
 				"resurrectCooldown":[
 					7, // Level 1
@@ -132,6 +146,8 @@ package monsters {
 					5, // Level 8
 					5, // Level 9
 					5, // Level 10
+					5, // Level 11
+					5, // Level 12
 				],
 				"hTime":[
 					1125, // Level 1
@@ -147,6 +163,8 @@ package monsters {
 					2000000, // Level 8
 					4000000, // Level 9
 					8000000, // Level 10
+					16000000, // Level 11
+					32000000, // Level 12
 				]
 			}
 		};

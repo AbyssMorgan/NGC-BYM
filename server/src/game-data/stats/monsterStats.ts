@@ -50,6 +50,8 @@ export const monsterStats: MonsterStatsMap = {
 			[88000, 3600 * 20], // Level 8
 			[176000, 3600 * 25], // Level 9
 			[352000, 3600 * 30], // Level 10
+			[704000, 3600 * 35], // Level 11
+			[1408000, 3600 * 40], // Level 12
 		],
 		props:{
 			speed:[
@@ -66,6 +68,8 @@ export const monsterStats: MonsterStatsMap = {
 				340, // Level 8
 				360, // Level 9
 				380, // Level 10
+				400, // Level 11
+				420, // Level 12
 			],
 			damage:[
 				60, // Level 1
@@ -78,18 +82,11 @@ export const monsterStats: MonsterStatsMap = {
 				95, // Level 8
 				100, // Level 9
 				110, // Level 10
+				120, // Level 11
+				130, // Level 12
 			],
 			cTime:[
 				15, // Level 1
-				10, // Level 2
-				8, // Level 3
-				7, // Level 4
-				6, // Level 5
-				5, // Level 6
-				5, // Level 7
-				5, // Level 8
-				5, // Level 9
-				5, // Level 10
 			],
 			cResource:[
 				250, // Level 1
@@ -102,20 +99,15 @@ export const monsterStats: MonsterStatsMap = {
 				2000, // Level 8
 				3000, // Level 9
 				4000, // Level 10
+				5000, // Level 11
+				6000, // Level 12
 			],
 			cStorage:[
 				10, // Level 1
-				10, // Level 2
-				10, // Level 3
-				9, // Level 4
-				8, // Level 5
-				7, // Level 6
-				7, // Level 7
-				6, // Level 8
-				5, // Level 9
-				5, // Level 10
 			],
-			bucket:[7],
+			bucket:[
+				10, // Level 1
+			],
 			targetGroup:[1],
 			hTime:[
 				5, // Level 1
@@ -128,6 +120,8 @@ export const monsterStats: MonsterStatsMap = {
 				2, // Level 8
 				2, // Level 9
 				2, // Level 10
+				2, // Level 11
+				2, // Level 12
 			],
 			hResource:[
 				75, // Level 1
@@ -140,8 +134,10 @@ export const monsterStats: MonsterStatsMap = {
 				500, // Level 8
 				600, // Level 9
 				700, // Level 10
+				800, // Level 11
+				1000, // Level 12
 			]
-		},
+		}
 	},
 	C2: {
 		resource:8000,
@@ -156,6 +152,8 @@ export const monsterStats: MonsterStatsMap = {
 			[256000, 3600 * 36], // Level 8
 			[512000, 3600 * 42], // Level 9
 			[1024000, 3600 * 48], // Level 10
+			[2048000, 3600 * 54], // Level 11
+			[4096000, 3600 * 60], // Level 12
 		],
 		props:{
 			speed:[
@@ -172,6 +170,8 @@ export const monsterStats: MonsterStatsMap = {
 				2200, // Level 8
 				2400, // Level 9
 				2600, // Level 10
+				2800, // Level 11
+				3000, // Level 12
 			],
 			damage:[
 				15, // Level 1
@@ -184,6 +184,8 @@ export const monsterStats: MonsterStatsMap = {
 				55, // Level 8
 				65, // Level 9
 				80, // Level 10
+				95, // Level 11
+				110, // Level 12
 			],
 			cTime:[
 				15, // Level 1
@@ -200,6 +202,8 @@ export const monsterStats: MonsterStatsMap = {
 				10000, // Level 8
 				20000, // Level 9
 				40000, // Level 10
+				80000, // Level 11
+				160000, // Level 12
 			],
 			cStorage:[
 				10, // Level 1
@@ -222,6 +226,8 @@ export const monsterStats: MonsterStatsMap = {
 				3000, // Level 8
 				6000, // Level 9
 				12000, // Level 10
+				24000, // Level 11
+				48000, // Level 12
 			]
 		}
 	},
@@ -238,6 +244,8 @@ export const monsterStats: MonsterStatsMap = {
 			[576000, 3600 * 24], // Level 8
 			[1152000, 3600 * 30], // Level 9
 			[2304000, 3600 * 34], // Level 10
+			[4608000, 3600 * 38], // Level 11
+			[9216000, 3600 * 42], // Level 12
 		],
 		props:{
 			speed:[
@@ -251,6 +259,8 @@ export const monsterStats: MonsterStatsMap = {
 				3.40, // Level 8
 				3.50, // Level 9
 				3.60, // Level 10
+				3.7, // Level 11
+				3.8, // Level 12
 			],
 			health:[
 				450, // Level 1
@@ -263,6 +273,8 @@ export const monsterStats: MonsterStatsMap = {
 				660, // Level 8
 				690, // Level 9
 				750, // Level 10
+				810, // Level 11
+				870, // Level 12
 			],
 			damage:[
 				15, // Level 1
@@ -275,6 +287,8 @@ export const monsterStats: MonsterStatsMap = {
 				90, // Level 8
 				120, // Level 9
 				150, // Level 10
+				180, // Level 11
+				210, // Level 12
 			],
 			cTime:[
 				23, // Level 1
@@ -290,6 +304,8 @@ export const monsterStats: MonsterStatsMap = {
 				3200, // Level 8
 				3600, // Level 9
 				4000, // Level 10
+				4400, // Level 11
+				4800, // Level 12
 			],
 			cStorage:[
 				15, // Level 1
@@ -312,6 +328,8 @@ export const monsterStats: MonsterStatsMap = {
 				1200, // Level 8
 				2500, // Level 9
 				3500, // Level 10
+				4500, // Level 11
+				5500, // Level 12
 			]
 		}
 	},
@@ -328,6 +346,8 @@ export const monsterStats: MonsterStatsMap = {
 			[640000, 3600 * 42], // Level 8
 			[1280000, 3600 * 50], // Level 9
 			[2560000, 3600 * 58], // Level 10
+			[5120000, 3600 * 66], // Level 11
+			[10240000, 3600 * 74], // Level 12
 		],
 		props:{
 			speed:[
@@ -344,6 +364,8 @@ export const monsterStats: MonsterStatsMap = {
 				280, // Level 8
 				300, // Level 9
 				320, // Level 10
+				340, // Level 11
+				360, // Level 12
 			],
 			damage:[
 				300, // Level 1
@@ -356,6 +378,8 @@ export const monsterStats: MonsterStatsMap = {
 				650, // Level 8
 				730, // Level 9
 				800, // Level 10
+				870, // Level 11
+				940, // Level 12
 			],
 			cTime:[
 				100, // Level 1
@@ -368,6 +392,8 @@ export const monsterStats: MonsterStatsMap = {
 				90, // Level 8
 				80, // Level 9
 				70, // Level 10
+				60, // Level 11
+				50, // Level 12
 			],
 			cResource:[
 				1500, // Level 1
@@ -380,6 +406,8 @@ export const monsterStats: MonsterStatsMap = {
 				50000, // Level 8
 				100000, // Level 9
 				200000, // Level 10
+				400000, // Level 11
+				800000, // Level 12
 			],
 			cStorage:[
 				20, // Level 1
@@ -399,6 +427,8 @@ export const monsterStats: MonsterStatsMap = {
 				27, // Level 8
 				25, // Level 9
 				25, // Level 10
+				25, // Level 11
+				25, // Level 12
 			],
 			hResource:[
 				450, // Level 1
@@ -411,6 +441,8 @@ export const monsterStats: MonsterStatsMap = {
 				7000, // Level 8
 				10000, // Level 9
 				20000, // Level 10
+				30000, // Level 11
+				40000, // Level 12
 			]
 		}
 	},
@@ -427,6 +459,8 @@ export const monsterStats: MonsterStatsMap = {
 			[2048000, 3600 * 60], // Level 8
 			[4096000, 3600 * 72], // Level 9
 			[8192000, 3600 * 84], // Level 10
+			[16384000, 3600 * 96], // Level 11
+			[32768000, 3600 * 108], // Level 12
 		],
 		props:{
 			speed:[
@@ -440,6 +474,8 @@ export const monsterStats: MonsterStatsMap = {
 				3.40, // Level 8
 				3.60, // Level 9
 				3.70, // Level 10
+				3.8, // Level 11
+				3.9, // Level 12
 			],
 			health:[
 				6000, // Level 1
@@ -452,6 +488,8 @@ export const monsterStats: MonsterStatsMap = {
 				32000, // Level 8
 				36000, // Level 9
 				38000, // Level 10
+				40000, // Level 11
+				42000, // Level 12
 			],
 			damage:[
 				4000, // Level 1
@@ -464,6 +502,8 @@ export const monsterStats: MonsterStatsMap = {
 				32000, // Level 8
 				36000, // Level 9
 				40000, // Level 10
+				44000, // Level 11
+				48000, // Level 12
 			],
 			cTime:[
 				1500, // Level 1
@@ -479,6 +519,8 @@ export const monsterStats: MonsterStatsMap = {
 				320000, // Level 8
 				640000, // Level 9
 				1280000, // Level 10
+				2560000, // Level 11
+				5120000, // Level 12
 			],
 			cStorage:[
 				20, // Level 1
@@ -502,6 +544,8 @@ export const monsterStats: MonsterStatsMap = {
 				96000, // Level 8
 				192000, // Level 9
 				384000, // Level 10
+				768000, // Level 11
+				1536000, // Level 12
 			]
 		}
 	},
@@ -518,6 +562,8 @@ export const monsterStats: MonsterStatsMap = {
 			[3280000, 3600 * 120], // Level 8
 			[6560000, 3600 * 144], // Level 9
 			[13120000, 3600 * 168], // Level 10
+			[26240000, 3600 * 192], // Level 11
+			[52480000, 3600 * 216], // Level 12
 		],
 		props:{
 			speed:[
@@ -534,6 +580,8 @@ export const monsterStats: MonsterStatsMap = {
 				3400, // Level 8
 				3700, // Level 9
 				4000, // Level 10
+				4300, // Level 11
+				4600, // Level 12
 			],
 			damage:[
 				50, // Level 1
@@ -546,6 +594,8 @@ export const monsterStats: MonsterStatsMap = {
 				140, // Level 8
 				160, // Level 9
 				180, // Level 10
+				200, // Level 11
+				220, // Level 12
 			],
 			cTime:[
 				100, // Level 1
@@ -563,6 +613,8 @@ export const monsterStats: MonsterStatsMap = {
 				96000, // Level 8
 				192000, // Level 9
 				384000, // Level 10
+				768000, // Level 11
+				1536000, // Level 12
 			],
 			cStorage:[
 				20, // Level 1
@@ -587,6 +639,8 @@ export const monsterStats: MonsterStatsMap = {
 				28800, // Level 8
 				57600, // Level 9
 				115200, // Level 10
+				230400, // Level 11
+				460800, // Level 12
 			]
 		}
 	},
@@ -603,6 +657,8 @@ export const monsterStats: MonsterStatsMap = {
 			[2400000, 3600 * 72], // Level 8
 			[3120000, 3600 * 84], // Level 9
 			[4080000, 3600 * 96], // Level 10
+			[5040000, 3600 * 108], // Level 11
+			[6000000, 3600 * 120], // Level 12
 		],
 		props:{
 			speed:[
@@ -619,6 +675,8 @@ export const monsterStats: MonsterStatsMap = {
 				12000, // Level 8
 				13500, // Level 9
 				15000, // Level 10
+				16500, // Level 11
+				18000, // Level 12
 			],
 			damage:[
 				200, // Level 1
@@ -631,6 +689,8 @@ export const monsterStats: MonsterStatsMap = {
 				550, // Level 8
 				600, // Level 9
 				650, // Level 10
+				700, // Level 11
+				750, // Level 12
 			],
 			cTime:[
 				225, // Level 1
@@ -643,6 +703,8 @@ export const monsterStats: MonsterStatsMap = {
 				180, // Level 8
 				180, // Level 9
 				180, // Level 10
+				180, // Level 11
+				180, // Level 12
 			],
 			cResource:[
 				2500, // Level 1
@@ -655,6 +717,8 @@ export const monsterStats: MonsterStatsMap = {
 				57600, // Level 8
 				115200, // Level 9
 				230400, // Level 10
+				460800, // Level 11
+				921600, // Level 12
 			],
 			cStorage:[
 				20, // Level 1
@@ -674,6 +738,8 @@ export const monsterStats: MonsterStatsMap = {
 				54, // Level 8
 				50, // Level 9
 				50, // Level 10
+				50, // Level 11
+				50, // Level 12
 			],
 			hResource:[
 				750, // Level 1
@@ -686,6 +752,8 @@ export const monsterStats: MonsterStatsMap = {
 				17280, // Level 8
 				34560, // Level 9
 				69120, // Level 10
+				138240, // Level 11
+				276480, // Level 12
 			]
 		}
 	},
@@ -702,6 +770,8 @@ export const monsterStats: MonsterStatsMap = {
 			[5760000, 3600 * 72], // Level 8
 			[11520000, 3600 * 84], // Level 9
 			[23040000, 3600 * 96], // Level 10
+			[46080000, 3600 * 108], // Level 11
+			[92160000, 3600 * 120], // Level 12
 		],
 		props:{
 			speed:[
@@ -715,6 +785,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.80, // Level 8
 				1.90, // Level 9
 				2.00, // Level 10
+				2.1, // Level 11
+				2.2, // Level 12
 			],
 			health:[
 				400, // Level 1
@@ -727,6 +799,8 @@ export const monsterStats: MonsterStatsMap = {
 				750, // Level 8
 				800, // Level 9
 				850, // Level 10
+				900, // Level 11
+				950, // Level 12
 			],
 			damage:[
 				600, // Level 1
@@ -739,6 +813,8 @@ export const monsterStats: MonsterStatsMap = {
 				960, // Level 8
 				1040, // Level 9
 				1120, // Level 10
+				1200, // Level 11
+				1280, // Level 12
 			],
 			cTime:[
 				450, // Level 1
@@ -751,6 +827,8 @@ export const monsterStats: MonsterStatsMap = {
 				160, // Level 8
 				145, // Level 9
 				130, // Level 10
+				115, // Level 11
+				100, // Level 12
 			],
 			cResource:[
 				18000, // Level 1
@@ -763,6 +841,8 @@ export const monsterStats: MonsterStatsMap = {
 				156250, // Level 8
 				195313, // Level 9
 				244141, // Level 10
+				305176, // Level 11
+				381470, // Level 12
 			],
 			cStorage:[
 				30, // Level 1
@@ -782,6 +862,8 @@ export const monsterStats: MonsterStatsMap = {
 				50, // Level 8
 				48, // Level 9
 				46, // Level 10
+				44, // Level 11
+				42, // Level 12
 			],
 			hResource:[
 				5400, // Level 1
@@ -794,6 +876,8 @@ export const monsterStats: MonsterStatsMap = {
 				46875, // Level 8
 				58594, // Level 9
 				73242, // Level 10
+				87890, // Level 11
+				102538, // Level 12
 			]
 		}
 	},
@@ -810,6 +894,8 @@ export const monsterStats: MonsterStatsMap = {
 			[24000000, 3600 * 100], // Level 8
 			[48000000, 3600 * 120], // Level 9
 			[96000000, 3600 * 140], // Level 10
+			[192000000, 3600 * 160], // Level 11
+			[384000000, 3600 * 180], // Level 12
 		],
 		props:{
 			speed:[
@@ -823,6 +909,8 @@ export const monsterStats: MonsterStatsMap = {
 				2.30, // Level 8
 				2.35, // Level 9
 				2.40, // Level 10
+				2.45, // Level 11
+				2.5, // Level 12
 			],
 			health:[
 				600, // Level 1
@@ -835,6 +923,8 @@ export const monsterStats: MonsterStatsMap = {
 				2000, // Level 8
 				2300, // Level 9
 				2600, // Level 10
+				2900, // Level 11
+				3200, // Level 12
 			],
 			damage:[
 				100, // Level 1
@@ -847,6 +937,8 @@ export const monsterStats: MonsterStatsMap = {
 				450, // Level 8
 				500, // Level 9
 				550, // Level 10
+				600, // Level 11
+				650, // Level 12
 			],
 			cTime:[
 				342, // Level 1
@@ -862,6 +954,8 @@ export const monsterStats: MonsterStatsMap = {
 				300000, // Level 8
 				600000, // Level 9
 				1200000, // Level 10
+				2400000, // Level 11
+				4800000, // Level 12
 			],
 			cStorage:[
 				30, // Level 1
@@ -884,6 +978,8 @@ export const monsterStats: MonsterStatsMap = {
 				90000, // Level 8
 				180000, // Level 9
 				360000, // Level 10
+				720000, // Level 11
+				1440000, // Level 12
 			]
 		}
 	},
@@ -900,6 +996,8 @@ export const monsterStats: MonsterStatsMap = {
 			[30000000, 3600 * 120], // Level 8
 			[60000000, 3600 * 144], // Level 9
 			[120000000, 3600 * 168], // Level 10
+			[240000000, 3600 * 192], // Level 11
+			[480000000, 3600 * 216], // Level 12
 		],
 		props:{
 			speed:[
@@ -913,6 +1011,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.70, // Level 8
 				1.80, // Level 9
 				1.90, // Level 10
+				2, // Level 11
+				2.1, // Level 12
 			],
 			health:[
 				5000, // Level 1
@@ -925,6 +1025,8 @@ export const monsterStats: MonsterStatsMap = {
 				6200, // Level 8
 				6400, // Level 9
 				6600, // Level 10
+				6800, // Level 11
+				7000, // Level 12
 			],
 			damage:[
 				200, // Level 1
@@ -937,6 +1039,8 @@ export const monsterStats: MonsterStatsMap = {
 				420, // Level 8
 				460, // Level 9
 				500, // Level 10
+				540, // Level 11
+				580, // Level 12
 			],
 			cTime:[
 				750, // Level 1
@@ -952,6 +1056,8 @@ export const monsterStats: MonsterStatsMap = {
 				480000, // Level 8
 				960000, // Level 9
 				1920000, // Level 10
+				3840000, // Level 11
+				7680000, // Level 12
 			],
 			cStorage:[
 				50, // Level 1
@@ -974,6 +1080,8 @@ export const monsterStats: MonsterStatsMap = {
 				144000, // Level 8
 				288000, // Level 9
 				576000, // Level 10
+				1152000, // Level 11
+				2304000, // Level 12
 			]
 		}
 	},
@@ -990,6 +1098,8 @@ export const monsterStats: MonsterStatsMap = {
 			[96000000, 3600 * 192], // Level 8
 			[192000000, 3600 * 224], // Level 9
 			[384000000, 3600 * 256], // Level 10
+			[768000000, 3600 * 288], // Level 11
+			[1536000000, 3600 * 320], // Level 12
 		],
 		props:{
 			speed:[
@@ -1003,6 +1113,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.40, // Level 8
 				1.40, // Level 9
 				1.50, // Level 10
+				1.6, // Level 11
+				1.7, // Level 12
 			],
 			health:[
 				1800, // Level 1
@@ -1015,6 +1127,8 @@ export const monsterStats: MonsterStatsMap = {
 				2600, // Level 8
 				2800, // Level 9
 				3000, // Level 10
+				3200, // Level 11
+				3400, // Level 12
 			],
 			damage:[
 				1200, // Level 1
@@ -1027,6 +1141,8 @@ export const monsterStats: MonsterStatsMap = {
 				2600, // Level 8
 				2800, // Level 9
 				3000, // Level 10
+				3200, // Level 11
+				3400, // Level 12
 			],
 			cTime:[
 				1384, // Level 1
@@ -1042,6 +1158,8 @@ export const monsterStats: MonsterStatsMap = {
 				1120000, // Level 8
 				2240000, // Level 9
 				4480000, // Level 10
+				8960000, // Level 11
+				17920000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -1064,6 +1182,8 @@ export const monsterStats: MonsterStatsMap = {
 				336000, // Level 8
 				672000, // Level 9
 				1344000, // Level 10
+				2688000, // Level 11
+				5376000, // Level 12
 			]
 		}
 	},
@@ -1080,6 +1200,8 @@ export const monsterStats: MonsterStatsMap = {
 			[112000000, 3600 * 288], // Level 8
 			[224000000, 3600 * 336], // Level 9
 			[448000000, 3600 * 384], // Level 10
+			[896000000, 3600 * 432], // Level 11
+			[1792000000, 3600 * 480], // Level 12
 		],
 		props:{
 			speed:[
@@ -1093,6 +1215,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.40, // Level 8
 				1.50, // Level 9
 				1.60, // Level 10
+				1.7, // Level 11
+				1.8, // Level 12
 			],
 			health:[
 				8000, // Level 1
@@ -1105,6 +1229,8 @@ export const monsterStats: MonsterStatsMap = {
 				30000, // Level 8
 				34500, // Level 9
 				40000, // Level 10
+				45500, // Level 11
+				51000, // Level 12
 			],
 			damage:[
 				1500, // Level 1
@@ -1117,6 +1243,8 @@ export const monsterStats: MonsterStatsMap = {
 				2100, // Level 8
 				2250, // Level 9
 				2500, // Level 10
+				2750, // Level 11
+				3000, // Level 12
 			],
 			cTime:[
 				3600, // Level 1
@@ -1132,6 +1260,8 @@ export const monsterStats: MonsterStatsMap = {
 				3200000, // Level 8
 				6400000, // Level 9
 				12800000, // Level 10
+				25600000, // Level 11
+				51200000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -1154,6 +1284,8 @@ export const monsterStats: MonsterStatsMap = {
 				960000, // Level 8
 				1920000, // Level 9
 				3840000, // Level 10
+				7680000, // Level 11
+				15360000, // Level 12
 			]
 		}
 	},
@@ -1170,6 +1302,8 @@ export const monsterStats: MonsterStatsMap = {
 			[51200000, 3600 * 192], // Level 8
 			[102400000, 3600 * 224], // Level 9
 			[204800000, 3600 * 256], // Level 10
+			[409600000, 3600 * 288], // Level 11
+			[819200000, 3600 * 320], // Level 12
 		],
 		movement:"burrow",
 		pathing:"direct",
@@ -1185,6 +1319,8 @@ export const monsterStats: MonsterStatsMap = {
 				4.50, // Level 8
 				4.75, // Level 9
 				5.00, // Level 10
+				5.25, // Level 11
+				5.5, // Level 12
 			],
 			health:[
 				2400, // Level 1
@@ -1197,6 +1333,8 @@ export const monsterStats: MonsterStatsMap = {
 				8400, // Level 8
 				9200, // Level 9
 				10000, // Level 10
+				10800, // Level 11
+				11600, // Level 12
 			],
 			damage:[
 				300, // Level 1
@@ -1209,6 +1347,8 @@ export const monsterStats: MonsterStatsMap = {
 				800, // Level 8
 				850, // Level 9
 				900, // Level 10
+				950, // Level 11
+				1000, // Level 12
 			],
 			cTime:[
 				1384, // Level 1
@@ -1224,6 +1364,8 @@ export const monsterStats: MonsterStatsMap = {
 				190000, // Level 8
 				380000, // Level 9
 				760000, // Level 10
+				1520000, // Level 11
+				3040000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -1246,6 +1388,8 @@ export const monsterStats: MonsterStatsMap = {
 				57000, // Level 8
 				114000, // Level 9
 				228000, // Level 10
+				456000, // Level 11
+				912000, // Level 12
 			]
 		}
 	},
@@ -1262,6 +1406,8 @@ export const monsterStats: MonsterStatsMap = {
 			[96000000, 3600 * 268], // Level 8
 			[192000000, 3600 * 312], // Level 9
 			[384000000, 3600 * 356], // Level 10
+			[768000000, 3600 * 400], // Level 11
+			[1536000000, 3600 * 444], // Level 12
 		],
 		movement:"fly",
 		pathing:"direct",
@@ -1281,6 +1427,8 @@ export const monsterStats: MonsterStatsMap = {
 				4.25, // Level 8
 				4.50, // Level 9
 				4.75, // Level 10
+				5, // Level 11
+				5.25, // Level 12
 			],
 			health:[
 				1600, // Level 1
@@ -1293,6 +1441,8 @@ export const monsterStats: MonsterStatsMap = {
 				5800, // Level 8
 				6600, // Level 9
 				7400, // Level 10
+				8200, // Level 11
+				9000, // Level 12
 			],
 			damage:[
 				300, // Level 1
@@ -1305,6 +1455,8 @@ export const monsterStats: MonsterStatsMap = {
 				900, // Level 8
 				1000, // Level 9
 				1200, // Level 10
+				1400, // Level 11
+				1600, // Level 12
 			],
 			cTime:[
 				1800, // Level 1
@@ -1317,6 +1469,8 @@ export const monsterStats: MonsterStatsMap = {
 				2640, // Level 8
 				2760, // Level 9
 				2880, // Level 10
+				3000, // Level 11
+				3120, // Level 12
 			],
 			cResource:[
 				70000, // Level 1
@@ -1329,6 +1483,8 @@ export const monsterStats: MonsterStatsMap = {
 				1600000, // Level 8
 				3200000, // Level 9
 				6400000, // Level 10
+				12800000, // Level 11
+				25600000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -1348,6 +1504,8 @@ export const monsterStats: MonsterStatsMap = {
 				792, // Level 8
 				828, // Level 9
 				864, // Level 10
+				900, // Level 11
+				936, // Level 12
 			],
 			hResource:[
 				21000, // Level 1
@@ -1360,6 +1518,8 @@ export const monsterStats: MonsterStatsMap = {
 				480000, // Level 8
 				960000, // Level 9
 				1920000, // Level 10
+				3840000, // Level 11
+				7680000, // Level 12
 			]
 		}
 	},
@@ -1376,6 +1536,8 @@ export const monsterStats: MonsterStatsMap = {
 			[144000000, 3600 * 304], // Level 8
 			[288000000, 3600 * 360], // Level 9
 			[576000000, 3600 * 416], // Level 10
+			[1152000000, 3600 * 472], // Level 11
+			[2304000000, 3600 * 528], // Level 12
 		],
 		movement:"fly",
 		pathing:"direct",
@@ -1397,6 +1559,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.10, // Level 8
 				1.15, // Level 9
 				1.20, // Level 10
+				1.25, // Level 11
+				1.3, // Level 12
 			],
 			health:[
 				8000, // Level 1
@@ -1409,6 +1573,8 @@ export const monsterStats: MonsterStatsMap = {
 				9400, // Level 8
 				9600, // Level 9
 				10000, // Level 10
+				10400, // Level 11
+				10800, // Level 12
 			],
 			damage:[
 				-400, // Level 1
@@ -1421,6 +1587,8 @@ export const monsterStats: MonsterStatsMap = {
 				-1060, // Level 8
 				-1080, // Level 9
 				-1100, // Level 10
+				-1120, // Level 11
+				-1140, // Level 12
 			],
 			cTime:[
 				2400,
@@ -1436,6 +1604,8 @@ export const monsterStats: MonsterStatsMap = {
 				2448000, // Level 8
 				4896000, // Level 9
 				9792000, // Level 10
+				19584000, // Level 11
+				39168000, // Level 12
 			],
 			cStorage:[
 				200, // Level 1
@@ -1458,6 +1628,8 @@ export const monsterStats: MonsterStatsMap = {
 				734400, // Level 8
 				1468800, // Level 9
 				2937600, // Level 10
+				5875200, // Level 11
+				11750400, // Level 12
 			]
 		}
 	},
@@ -1474,6 +1646,8 @@ export const monsterStats: MonsterStatsMap = {
 			[4096000, 3600 * 96], // Level 8
 			[8192000, 3600 * 108], // Level 9
 			[16384000, 3600 * 120], // Level 10
+			[32768000, 3600 * 132], // Level 11
+			[65536000, 3600 * 144], // Level 12
 		],
 		movement:"fly",
 		pathing:"direct",
@@ -1495,6 +1669,8 @@ export const monsterStats: MonsterStatsMap = {
 				3.25, // Level 8
 				3.50, // Level 9
 				3.75, // Level 10
+				4, // Level 11
+				4.25, // Level 12
 			],
 			health:[
 				750, // Level 1
@@ -1507,6 +1683,8 @@ export const monsterStats: MonsterStatsMap = {
 				1100, // Level 8
 				1150, // Level 9
 				1200, // Level 10
+				1250, // Level 11
+				1300, // Level 12
 			],
 			damage:[
 				-60, // Level 1
@@ -1519,6 +1697,8 @@ export const monsterStats: MonsterStatsMap = {
 				-130, // Level 8
 				-140, // Level 9
 				-150, // Level 10
+				-160, // Level 11
+				-170, // Level 12
 			],
 			cTime:[
 				1200, // Level 1
@@ -1534,6 +1714,8 @@ export const monsterStats: MonsterStatsMap = {
 				360000, // Level 8
 				720000, // Level 9
 				1440000, // Level 10
+				2880000, // Level 11
+				5760000, // Level 12
 			],
 			cStorage:[
 				60, // Level 1
@@ -1556,6 +1738,8 @@ export const monsterStats: MonsterStatsMap = {
 				108000, // Level 8
 				216000, // Level 9
 				432000, // Level 10
+				864000, // Level 11
+				1728000, // Level 12
 			]
 		}
 	},
@@ -1572,6 +1756,8 @@ export const monsterStats: MonsterStatsMap = {
 			[34000000, 3600 * 120], // Level 8
 			[68000000, 3600 * 140], // Level 9
 			[136000000, 3600 * 160], // Level 10
+			[272000000, 3600 * 180], // Level 11
+			[544000000, 3600 * 200], // Level 12
 		],
 		props:{
 			speed:[
@@ -1585,6 +1771,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.70, // Level 8
 				1.80, // Level 9
 				1.90, // Level 10
+				2, // Level 11
+				2.1, // Level 12
 			],
 			health:[
 				1700, // Level 1
@@ -1597,6 +1785,8 @@ export const monsterStats: MonsterStatsMap = {
 				2200, // Level 8
 				2300, // Level 9
 				2400, // Level 10
+				2500, // Level 11
+				2600, // Level 12
 			],
 			damage:[
 				850, // Level 1
@@ -1609,6 +1799,8 @@ export const monsterStats: MonsterStatsMap = {
 				1800, // Level 8
 				2000, // Level 9
 				2200, // Level 10
+				2400, // Level 11
+				2600, // Level 12
 			],
 			cTime:[
 				500, // Level 1
@@ -1621,6 +1813,8 @@ export const monsterStats: MonsterStatsMap = {
 				350, // Level 8
 				400, // Level 9
 				450, // Level 10
+				500, // Level 11
+				550, // Level 12
 			],
 			cResource:[
 				27000, // Level 1
@@ -1633,6 +1827,8 @@ export const monsterStats: MonsterStatsMap = {
 				600000, // Level 8
 				1200000, // Level 9
 				2400000, // Level 10
+				4800000, // Level 11
+				9600000, // Level 12
 			],
 			cStorage:[
 				40, // Level 1
@@ -1652,6 +1848,8 @@ export const monsterStats: MonsterStatsMap = {
 				5, // Level 8
 				5, // Level 9
 				6, // Level 10
+				7, // Level 11
+				8, // Level 12
 			],
 			hTime:[
 				150, // Level 1
@@ -1664,6 +1862,8 @@ export const monsterStats: MonsterStatsMap = {
 				75, // Level 8
 				75, // Level 9
 				75, // Level 10
+				75, // Level 11
+				75, // Level 12
 			],
 			hResource:[
 				8100, // Level 1
@@ -1676,6 +1876,8 @@ export const monsterStats: MonsterStatsMap = {
 				180000, // Level 8
 				360000, // Level 9
 				720000, // Level 10
+				1440000, // Level 11
+				2880000, // Level 12
 			]
 		}
 	},
@@ -1692,6 +1894,8 @@ export const monsterStats: MonsterStatsMap = {
 			[34000000, 3600 * 120], // Level 8
 			[68000000, 3600 * 140], // Level 9
 			[136000000, 3600 * 160], // Level 10
+			[272000000, 3600 * 180], // Level 11
+			[544000000, 3600 * 200], // Level 12
 		],
 		props:{
 			speed:[
@@ -1705,6 +1909,8 @@ export const monsterStats: MonsterStatsMap = {
 				2.20, // Level 8
 				2.30, // Level 9
 				2.40, // Level 10
+				2.5, // Level 11
+				2.6, // Level 12
 			],
 			health:[
 				250, // Level 1
@@ -1720,6 +1926,8 @@ export const monsterStats: MonsterStatsMap = {
 				380, // Level 8
 				390, // Level 9
 				400, // Level 10
+				410, // Level 11
+				420, // Level 12
 			],
 			cTime:[
 				500, // Level 1
@@ -1732,6 +1940,8 @@ export const monsterStats: MonsterStatsMap = {
 				150, // Level 8
 				100, // Level 9
 				50, // Level 10
+				0, // Level 11
+				-50, // Level 12
 			],
 			cResource:[
 				27000, // Level 1
@@ -1744,6 +1954,8 @@ export const monsterStats: MonsterStatsMap = {
 				600000, // Level 8
 				1200000, // Level 9
 				2400000, // Level 10
+				4800000, // Level 11
+				9600000, // Level 12
 			],
 			cStorage:[
 				40, // Level 1
@@ -1767,6 +1979,8 @@ export const monsterStats: MonsterStatsMap = {
 			[112000000, 3600 * 96], // Level 8
 			[224000000, 3600 * 108], // Level 9
 			[448000000, 3600 * 120], // Level 10
+			[896000000, 3600 * 132], // Level 11
+			[1792000000, 3600 * 144], // Level 12
 		],
 		props:{
 			range:[
@@ -1786,6 +2000,8 @@ export const monsterStats: MonsterStatsMap = {
 				3.00, // Level 8
 				3.20, // Level 9
 				3.50, // Level 10
+				3.8, // Level 11
+				4.1, // Level 12
 			],
 			health:[
 				28000, // Level 1
@@ -1798,6 +2014,8 @@ export const monsterStats: MonsterStatsMap = {
 				44000, // Level 8
 				48000, // Level 9
 				52000, // Level 10
+				56000, // Level 11
+				60000, // Level 12
 			],
 			damage:[
 				-170, // Level 1
@@ -1810,6 +2028,8 @@ export const monsterStats: MonsterStatsMap = {
 				-310, // Level 8
 				-330, // Level 9
 				-350, // Level 10
+				-370, // Level 11
+				-390, // Level 12
 			],
 			cTime:[
 				4500, // Level 1
@@ -1825,6 +2045,8 @@ export const monsterStats: MonsterStatsMap = {
 				6000000, // Level 8
 				9000000, // Level 9
 				12000000, // Level 10
+				15000000, // Level 11
+				18000000, // Level 12
 			],
 			cStorage:[
 				60, // Level 1
@@ -1847,6 +2069,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.70, // Level 8
 				1.80, // Level 9
 				1.90, // Level 10
+				2, // Level 11
+				2.1, // Level 12
 			],
 			zombieDamageMultiplier:[
 				1.00, // Level 1
@@ -1859,6 +2083,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.70, // Level 8
 				1.80, // Level 9
 				1.90, // Level 10
+				2, // Level 11
+				2.1, // Level 12
 			],
 			resurrectCooldown:[
 				7, // Level 1
@@ -1871,6 +2097,8 @@ export const monsterStats: MonsterStatsMap = {
 				5, // Level 8
 				5, // Level 9
 				5, // Level 10
+				5, // Level 11
+				5, // Level 12
 			],
 			hTime:[
 				1125, // Level 1
@@ -1886,6 +2114,8 @@ export const monsterStats: MonsterStatsMap = {
 				2000000, // Level 8
 				4000000, // Level 9
 				8000000, // Level 10
+				16000000, // Level 11
+				32000000, // Level 12
 			]
 		}
 	},
@@ -1902,6 +2132,8 @@ export const monsterStats: MonsterStatsMap = {
 			[57600, 3600 * 12], // Level 8
 			[115200, 3600 * 14], // Level 9
 			[230400, 3600 * 16], // Level 10
+			[460800, 3600 * 18], // Level 11
+			[921600, 3600 * 20], // Level 12
 		],
 		props:{
 			speed:[
@@ -1918,6 +2150,8 @@ export const monsterStats: MonsterStatsMap = {
 				630, // Level 8
 				670, // Level 9
 				720, // Level 10
+				770, // Level 11
+				820, // Level 12
 			],
 			damage:[
 				160, // Level 1
@@ -1930,6 +2164,8 @@ export const monsterStats: MonsterStatsMap = {
 				450, // Level 8
 				500, // Level 9
 				550, // Level 10
+				600, // Level 11
+				650, // Level 12
 			],
 			cTime:[
 				15, // Level 1
@@ -1942,6 +2178,8 @@ export const monsterStats: MonsterStatsMap = {
 				5, // Level 8
 				5, // Level 9
 				5, // Level 10
+				5, // Level 11
+				5, // Level 12
 			],
 			cResource:[
 				500, // Level 1
@@ -1954,6 +2192,8 @@ export const monsterStats: MonsterStatsMap = {
 				40000, // Level 8
 				80000, // Level 9
 				160000, // Level 10
+				320000, // Level 11
+				640000, // Level 12
 			],
 			cStorage:[
 				15, // Level 1
@@ -1978,6 +2218,8 @@ export const monsterStats: MonsterStatsMap = {
 				12000, // Level 8
 				24000, // Level 9
 				48000, // Level 10
+				96000, // Level 11
+				192000, // Level 12
 			]
 		}
 	},
@@ -1994,6 +2236,8 @@ export const monsterStats: MonsterStatsMap = {
 			[115200, 3600 * 40], // Level 8
 			[230400, 3600 * 48], // Level 9
 			[460800, 3600 * 56], // Level 10
+			[921600, 3600 * 64], // Level 11
+			[1843200, 3600 * 72], // Level 12
 		],
 		props:{
 			speed:[
@@ -2010,6 +2254,8 @@ export const monsterStats: MonsterStatsMap = {
 				4100, // Level 8
 				4350, // Level 9
 				4600, // Level 10
+				4850, // Level 11
+				5100, // Level 12
 			],
 			damage:[
 				80, // Level 1
@@ -2022,6 +2268,8 @@ export const monsterStats: MonsterStatsMap = {
 				130, // Level 8
 				140, // Level 9
 				150, // Level 10
+				160, // Level 11
+				170, // Level 12
 			],
 			cTime:[
 				15, // Level 1
@@ -2034,6 +2282,8 @@ export const monsterStats: MonsterStatsMap = {
 				16, // Level 8
 				16, // Level 9
 				16, // Level 10
+				16, // Level 11
+				16, // Level 12
 			],
 			cResource:[
 				2500, // Level 1
@@ -2046,6 +2296,8 @@ export const monsterStats: MonsterStatsMap = {
 				80000, // Level 8
 				160000, // Level 9
 				320000, // Level 10
+				640000, // Level 11
+				1280000, // Level 12
 			],
 			cStorage:[
 				15, // Level 1
@@ -2068,6 +2320,8 @@ export const monsterStats: MonsterStatsMap = {
 				8400, // Level 8
 				9600, // Level 9
 				10800, // Level 10
+				12000, // Level 11
+				13200, // Level 12
 			]
 		}
 	},
@@ -2084,6 +2338,8 @@ export const monsterStats: MonsterStatsMap = {
 			[230400, 3600 * 180], // Level 8
 			[230400, 3600 * 216], // Level 9
 			[230400, 3600 * 252], // Level 10
+			[230400, 3600 * 288], // Level 11
+			[230400, 3600 * 324], // Level 12
 		],
 		movement:"burrow",
 		pathing:"direct",
@@ -2099,6 +2355,8 @@ export const monsterStats: MonsterStatsMap = {
 				2.00, // Level 8
 				2.00, // Level 9
 				2.00, // Level 10
+				2, // Level 11
+				2, // Level 12
 			],
 			health:[
 				2000, // Level 1
@@ -2111,6 +2369,8 @@ export const monsterStats: MonsterStatsMap = {
 				4800, // Level 8
 				5200, // Level 9
 				5600, // Level 10
+				6000, // Level 11
+				6400, // Level 12
 			],
 			damage:[
 				490, // Level 1
@@ -2123,6 +2383,8 @@ export const monsterStats: MonsterStatsMap = {
 				925, // Level 8
 				1000, // Level 9
 				1105, // Level 10
+				1210, // Level 11
+				1315, // Level 12
 			],
 			cTime:[
 				450, // Level 1
@@ -2135,6 +2397,8 @@ export const monsterStats: MonsterStatsMap = {
 				160, // Level 8
 				150, // Level 9
 				140, // Level 10
+				130, // Level 11
+				120, // Level 12
 			],
 			cResource:[
 				31000, // Level 1
@@ -2147,6 +2411,8 @@ export const monsterStats: MonsterStatsMap = {
 				220000, // Level 8
 				440000, // Level 9
 				880000, // Level 10
+				1760000, // Level 11
+				3520000, // Level 12
 			],
 			cStorage:[
 				30, // Level 1
@@ -2166,6 +2432,8 @@ export const monsterStats: MonsterStatsMap = {
 				59, // Level 8
 				59, // Level 9
 				59, // Level 10
+				59, // Level 11
+				59, // Level 12
 			],
 			hResource:[
 				9300, // Level 1
@@ -2178,6 +2446,8 @@ export const monsterStats: MonsterStatsMap = {
 				66000, // Level 8
 				132000, // Level 9
 				264000, // Level 10
+				528000, // Level 11
+				1056000, // Level 12
 			]
 		}
 	},
@@ -2194,6 +2464,8 @@ export const monsterStats: MonsterStatsMap = {
 			[1843200, 3600 * 180], // Level 8
 			[3686400, 3600 * 216], // Level 9
 			[7372800, 3600 * 252], // Level 10
+			[14745600, 3600 * 288], // Level 11
+			[29491200, 3600 * 324], // Level 12
 		],
 		movement:"jump",
 		props:{
@@ -2211,6 +2483,8 @@ export const monsterStats: MonsterStatsMap = {
 				700, // Level 8
 				740, // Level 9
 				780, // Level 10
+				820, // Level 11
+				860, // Level 12
 			],
 			damage:[
 				100, // Level 1
@@ -2223,6 +2497,8 @@ export const monsterStats: MonsterStatsMap = {
 				160, // Level 8
 				170, // Level 9
 				180, // Level 10
+				190, // Level 11
+				200, // Level 12
 			],
 			cTime:[
 				100, // Level 1
@@ -2235,6 +2511,8 @@ export const monsterStats: MonsterStatsMap = {
 				90, // Level 8
 				90, // Level 9
 				90, // Level 10
+				90, // Level 11
+				90, // Level 12
 			],
 			cResource:[
 				3000, // Level 1
@@ -2247,6 +2525,8 @@ export const monsterStats: MonsterStatsMap = {
 				28000, // Level 8
 				56000, // Level 9
 				112000, // Level 10
+				224000, // Level 11
+				448000, // Level 12
 			],
 			cStorage:[
 				15, // Level 1
@@ -2266,6 +2546,8 @@ export const monsterStats: MonsterStatsMap = {
 				27, // Level 8
 				27, // Level 9
 				27, // Level 10
+				27, // Level 11
+				27, // Level 12
 			],
 			hResource:[
 				900, // Level 1
@@ -2278,6 +2560,8 @@ export const monsterStats: MonsterStatsMap = {
 				8400, // Level 8
 				16800, // Level 9
 				33600, // Level 10
+				67200, // Level 11
+				134400, // Level 12
 			]
 		}
 	},
@@ -2294,6 +2578,8 @@ export const monsterStats: MonsterStatsMap = {
 			[14745600, 3600 * 240], // Level 8
 			[29491200, 3600 * 288], // Level 9
 			[58982400, 3600 * 336], // Level 10
+			[117964800, 3600 * 384], // Level 11
+			[235929600, 3600 * 432], // Level 12
 		],
 		movement:"fly",
 		pathing:"direct",
@@ -2312,6 +2598,8 @@ export const monsterStats: MonsterStatsMap = {
 				6800, // Level 8
 				7400, // Level 9
 				8000, // Level 10
+				8600, // Level 11
+				9200, // Level 12
 			],
 			damage:[
 				600, // Level 1
@@ -2324,6 +2612,8 @@ export const monsterStats: MonsterStatsMap = {
 				1100, // Level 8
 				1250, // Level 9
 				1400, // Level 10
+				1550, // Level 11
+				1700, // Level 12
 			],
 			cTime:[
 				1800, // Level 1
@@ -2336,6 +2626,8 @@ export const monsterStats: MonsterStatsMap = {
 				2800, // Level 8
 				3000, // Level 9
 				3200, // Level 10
+				3400, // Level 11
+				3600, // Level 12
 			],
 			cResource:[
 				88000, // Level 1
@@ -2348,6 +2640,8 @@ export const monsterStats: MonsterStatsMap = {
 				1948000, // Level 8
 				3896000, // Level 9
 				7792000, // Level 10
+				15584000, // Level 11
+				31168000, // Level 12
 			],
 			cStorage:[
 				40, // Level 1
@@ -2367,6 +2661,8 @@ export const monsterStats: MonsterStatsMap = {
 				800, // Level 8
 				850, // Level 9
 				900, // Level 10
+				950, // Level 11
+				1000, // Level 12
 			],
 			hResource:[
 				26400, // Level 1 
@@ -2379,6 +2675,8 @@ export const monsterStats: MonsterStatsMap = {
 				584400, // Level 8
 				1168800, // Level 9
 				2337600, // Level 10
+				4675200, // Level 11
+				9350400, // Level 12
 			]
 		}
 	},
@@ -2395,6 +2693,8 @@ export const monsterStats: MonsterStatsMap = {
 			[29491200, 3600 * 240], // Level 8
 			[58982400, 3600 * 288], // Level 9
 			[117964800, 3600 * 336], // Level 10
+			[235929600, 3600 * 384], // Level 11
+			[471859200, 3600 * 432], // Level 12
 		],
 		props:{
 			speed:[
@@ -2408,6 +2708,8 @@ export const monsterStats: MonsterStatsMap = {
 				1.70, // Level 8
 				1.70, // Level 9
 				1.80, // Level 10
+				1.9, // Level 11
+				2, // Level 12
 			],
 			health:[
 				7600, // Level 1
@@ -2420,6 +2722,8 @@ export const monsterStats: MonsterStatsMap = {
 				14900, // Level 8
 				16100, // Level 9
 				17500, // Level 10
+				18900, // Level 11
+				20300, // Level 12
 			],
 			damage:[
 				400, // Level 1
@@ -2432,6 +2736,8 @@ export const monsterStats: MonsterStatsMap = {
 				680, // Level 8
 				760, // Level 9
 				850, // Level 10
+				940, // Level 11
+				1030, // Level 12
 			],
 			cTime:[
 				1800, // Level 1
@@ -2444,6 +2750,8 @@ export const monsterStats: MonsterStatsMap = {
 				1800, // Level 8
 				1800, // Level 9
 				1800, // Level 10
+				1800, // Level 11
+				1800, // Level 12
 			],
 			cResource:[
 				80000, // Level 1
@@ -2456,6 +2764,8 @@ export const monsterStats: MonsterStatsMap = {
 				1300000, // Level 8
 				2600000, // Level 9
 				5200000, // Level 10
+				10400000, // Level 11
+				20800000, // Level 12
 			],
 			cStorage:[
 				50, // Level 1
@@ -2478,6 +2788,8 @@ export const monsterStats: MonsterStatsMap = {
 				390000, // Level 8
 				780000, // Level 9
 				1560000, // Level 10
+				3120000, // Level 11
+				6240000, // Level 12
 			]
 		}
 	},
@@ -2494,6 +2806,8 @@ export const monsterStats: MonsterStatsMap = {
 			[58982400, 3600 * 384], // Level 8
 			[117964800, 3600 * 432], // Level 9
 			[235929600, 3600 * 480], // Level 10
+			[471859200, 3600 * 528], // Level 11
+			[943718400, 3600 * 576], // Level 12
 		],
 		props:{
 			range:[
@@ -2510,6 +2824,8 @@ export const monsterStats: MonsterStatsMap = {
 				2.40, // Level 8
 				2.50, // Level 9
 				2.60, // Level 10
+				2.7, // Level 11
+				2.8, // Level 12
 			],
 			health:[
 				1120, // Level 1
@@ -2522,6 +2838,8 @@ export const monsterStats: MonsterStatsMap = {
 				2800, // Level 8
 				3100, // Level 9
 				3500, // Level 10
+				3900, // Level 11
+				4300, // Level 12
 			],
 			damage:[
 				700, // Level 1
@@ -2534,6 +2852,8 @@ export const monsterStats: MonsterStatsMap = {
 				1650, // Level 8
 				1800, // Level 9
 				2000, // Level 10
+				2200, // Level 11
+				2400, // Level 12
 			],
 			cTime:[
 				1384, // Level 1
@@ -2546,6 +2866,8 @@ export const monsterStats: MonsterStatsMap = {
 				1384, // Level 8
 				1384, // Level 9
 				1384, // Level 10
+				1384, // Level 11
+				1384, // Level 12
 			],
 			cResource:[
 				60000, // Level 1
@@ -2558,6 +2880,8 @@ export const monsterStats: MonsterStatsMap = {
 				1800000, // Level 8
 				3600000, // Level 9
 				7200000, // Level 10
+				14400000, // Level 11
+				28800000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -2580,6 +2904,8 @@ export const monsterStats: MonsterStatsMap = {
 				540000, // Level 8
 				1080000, // Level 9
 				2160000, // Level 10
+				4320000, // Level 11
+				8640000, // Level 12
 			]
 		}
 	},
@@ -2596,6 +2922,8 @@ export const monsterStats: MonsterStatsMap = {
 			[76992000, 3600 * 528], // Level 8
 			[153984000, 3600 * 576], // Level 9
 			[307968000, 3600 * 624], // Level 10
+			[615936000, 3600 * 672], // Level 11
+			[1231872000, 3600 * 720], // Level 12
 		],
 		movement:"burrow",
 		pathing:"direct",
@@ -2611,6 +2939,8 @@ export const monsterStats: MonsterStatsMap = {
 				3.20, // Level 8
 				3.30, // Level 9
 				3.40, // Level 10
+				3.5, // Level 11
+				3.6, // Level 12
 			],
 			health:[
 				6200, // Level 1
@@ -2623,6 +2953,8 @@ export const monsterStats: MonsterStatsMap = {
 				21800, // Level 8
 				24700, // Level 9
 				27600, // Level 10
+				30500, // Level 11
+				33400, // Level 12
 			],
 			damage:[
 				1200, // Level 1
@@ -2635,6 +2967,8 @@ export const monsterStats: MonsterStatsMap = {
 				3060, // Level 8
 				3340, // Level 9
 				3620, // Level 10
+				3900, // Level 11
+				4180, // Level 12
 			],
 			cTime:[
 				2700, // Level 1
@@ -2650,6 +2984,8 @@ export const monsterStats: MonsterStatsMap = {
 				4816000, // Level 8
 				9632000, // Level 9
 				19264000, // Level 10
+				38528000, // Level 11
+				77056000, // Level 12
 			],
 			cStorage:[
 				70, // Level 1
@@ -2672,6 +3008,8 @@ export const monsterStats: MonsterStatsMap = {
 				1444800, // Level 8
 				2889600, // Level 9
 				5779200, // Level 10
+				11558400, // Level 11
+				23116800, // Level 12
 			]
 		}
 	},

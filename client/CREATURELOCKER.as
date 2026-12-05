@@ -56,6 +56,8 @@ package {
 		public static const NUM_CREEP_TYPE:int = 18;
 		
 		public static const NUM_ICREEP_TYPE:int = 8;
+
+		public static const MAX_LEVEL:int = 12;
 		
 		
 		public function CREATURELOCKER()

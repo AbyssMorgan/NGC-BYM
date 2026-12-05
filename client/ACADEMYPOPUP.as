@@ -80,29 +80,29 @@ package
          bB.mcTime.tTitle.htmlText = "<b>" + KEYS.Get("#r_time#") + "</b>";
          for(_loc2_ in CREATURELOCKER._creatures)
          {
-            if(CREATURES.GetProperty(_loc2_,"speed",10) > _maxSpeed)
+            if(CREATURES.GetProperty(_loc2_,"speed",CREATURELOCKER.MAX_LEVEL) > _maxSpeed)
             {
-               _maxSpeed = CREATURES.GetProperty(_loc2_,"speed",10);
+               _maxSpeed = CREATURES.GetProperty(_loc2_,"speed",CREATURELOCKER.MAX_LEVEL);
             }
-            if(CREATURES.GetProperty(_loc2_,"health",10) > _maxHealth)
+            if(CREATURES.GetProperty(_loc2_,"health",CREATURELOCKER.MAX_LEVEL) > _maxHealth)
             {
-               _maxHealth = CREATURES.GetProperty(_loc2_,"health",10);
+               _maxHealth = CREATURES.GetProperty(_loc2_,"health",CREATURELOCKER.MAX_LEVEL);
             }
-            if(CREATURES.GetProperty(_loc2_,"damage",10) > _maxDamage)
+            if(CREATURES.GetProperty(_loc2_,"damage",CREATURELOCKER.MAX_LEVEL) > _maxDamage)
             {
-               _maxDamage = CREATURES.GetProperty(_loc2_,"damage",10);
+               _maxDamage = CREATURES.GetProperty(_loc2_,"damage",CREATURELOCKER.MAX_LEVEL);
             }
-            if(CREATURES.GetProperty(_loc2_,"cTime",10) > _maxTime)
+            if(CREATURES.GetProperty(_loc2_,"cTime",CREATURELOCKER.MAX_LEVEL) > _maxTime)
             {
-               _maxTime = CREATURES.GetProperty(_loc2_,"cTime",10);
+               _maxTime = CREATURES.GetProperty(_loc2_,"cTime",CREATURELOCKER.MAX_LEVEL);
             }
-            if(CREATURES.GetProperty(_loc2_,"cResource",10) > _maxResource)
+            if(CREATURES.GetProperty(_loc2_,"cResource",CREATURELOCKER.MAX_LEVEL) > _maxResource)
             {
-               _maxResource = CREATURES.GetProperty(_loc2_,"cResource",10);
+               _maxResource = CREATURES.GetProperty(_loc2_,"cResource",CREATURELOCKER.MAX_LEVEL);
             }
-            if(CREATURES.GetProperty(_loc2_,"cStorage",10) > _maxStorage)
+            if(CREATURES.GetProperty(_loc2_,"cStorage",CREATURELOCKER.MAX_LEVEL) > _maxStorage)
             {
-               _maxStorage = CREATURES.GetProperty(_loc2_,"cStorage",10);
+               _maxStorage = CREATURES.GetProperty(_loc2_,"cStorage",CREATURELOCKER.MAX_LEVEL);
             }
          }
          if(ACADEMY._building._upgrading)

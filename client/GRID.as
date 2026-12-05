@@ -67,17 +67,19 @@ package
          var _loc6_:int = 0;
          var _loc7_:int = 0;
          var _loc9_:int = 0;
+         var _loc10_:int = Math.ceil(GRID._mapWidth / 10);
+         var _loc11_:int = Math.ceil(GRID._mapHeight / 10);
          var _loc2_:Rectangle = param1._footprint[0];
          var _loc8_:int = 0;
-         while(_loc8_ < 120)
+         while(_loc8_ < _loc10_)
          {
             _loc9_ = 0;
-            while(_loc9_ < 100)
+            while(_loc9_ < _loc11_)
             {
-               _loc4_ = ToISO(-(GLOBAL._mapWidth * 0.5) + _loc8_ * 10,-(GLOBAL._mapHeight * 0.5) + _loc9_ * 10,0);
+               _loc4_ = ToISO(-(GRID._mapWidth * 0.5) + _loc8_ * 10,-(GRID._mapHeight * 0.5) + _loc9_ * 10,0);
                if(!FootprintBlocked(param1._footprint,_loc4_,true))
                {
-                  LOGGER.Log("err","GRID.FindSpace " + _loc8_ + ", " + _loc9_ + ", " + _loc4_.x + ", " + _loc4_.y);
+                  LOGGER.Log("err","GRID.FindSpace " + param1._type + ":" + _loc8_ + ", " + _loc9_ + ", " + _loc4_.x + ", " + _loc4_.y);
                   param1._mc.x = _loc4_.x;
                   param1._mc.y = _loc4_.y;
                   param1._mcBase.x = _loc4_.x;

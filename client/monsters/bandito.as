@@ -25,6 +25,8 @@ package monsters {
 				[2400000, 3600 * 72], // Level 8
 				[3120000, 3600 * 84], // Level 9
 				[4080000, 3600 * 96], // Level 10
+				[5040000, 3600 * 108], // Level 11
+				[6000000, 3600 * 120], // Level 12
 			],
 			"props":{
 				"speed":[
@@ -41,6 +43,8 @@ package monsters {
 					12000, // Level 8
 					13500, // Level 9
 					15000, // Level 10
+					16500, // Level 11
+					18000, // Level 12
 				],
 				"damage":[
 					200, // Level 1
@@ -53,6 +57,8 @@ package monsters {
 					550, // Level 8
 					600, // Level 9
 					650, // Level 10
+					700, // Level 11
+					750, // Level 12
 				],
 				"cTime":[
 					225, // Level 1
@@ -65,6 +71,8 @@ package monsters {
 					180, // Level 8
 					180, // Level 9
 					180, // Level 10
+					180, // Level 11
+					180, // Level 12
 				],
 				"cResource":[
 					2500, // Level 1
@@ -77,6 +85,8 @@ package monsters {
 					57600, // Level 8
 					115200, // Level 9
 					230400, // Level 10
+					460800, // Level 11
+					921600, // Level 12
 				],
 				"cStorage":[
 					20, // Level 1
@@ -96,6 +106,8 @@ package monsters {
 					54, // Level 8
 					50, // Level 9
 					50, // Level 10
+					50, // Level 11
+					50, // Level 12
 				],
 				"hResource":[
 					750, // Level 1
@@ -108,6 +120,8 @@ package monsters {
 					17280, // Level 8
 					34560, // Level 9
 					69120, // Level 10
+					138240, // Level 11
+					276480, // Level 12
 				]
 			}
 		};

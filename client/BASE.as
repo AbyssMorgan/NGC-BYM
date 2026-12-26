@@ -5687,6 +5687,7 @@ package
 				}
 				trace("power = " + power.Get());
 				_basePower.Set(power.Get());
+				QUESTS.Check("base_power", power.Get());
 			}
 		}
 

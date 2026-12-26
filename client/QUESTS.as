@@ -123,6 +123,7 @@ package
 				"assault_de":0,
 				"assault_towers":0,
 				"assault_monsters":0,
+				"base_power":0,
 				"level_up":0,
 				"champion_1":0,
 				"champion_2":0,
@@ -7098,6 +7099,886 @@ package
 					"rules":
 					{
 						"assault_monsters": 1000000
+					}
+				},
+
+				{
+					"order": 50000,
+					"list": true,
+					"reward": [new SecNum(100000), new SecNum(100000), new SecNum(100000), new SecNum(100000), new SecNum(0)],
+					"id": "POWER50K",
+					"group": 5,
+					"name": "Base Power 50K",
+					"description": "Upgrade base power to 50K",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"rules":
+					{
+						"base_power": 50000
+					}
+				},
+				{
+					"order": 100000,
+					"list": true,
+					"reward": [new SecNum(500000), new SecNum(500000), new SecNum(500000), new SecNum(500000), new SecNum(0)],
+					"id": "POWER100K",
+					"group": 5,
+					"name": "Base Power 100K",
+					"description": "Upgrade base power to 100K",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER50K",
+					"rules":
+					{
+						"base_power": 100000
+					}
+				},
+				{
+					"order": 250000,
+					"list": true,
+					"reward": [new SecNum(5000000), new SecNum(5000000), new SecNum(5000000), new SecNum(5000000), new SecNum(0)],
+					"id": "POWER250K",
+					"group": 5,
+					"name": "Base Power 250K",
+					"description": "Upgrade base power to 250K",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER100K",
+					"rules":
+					{
+						"base_power": 250000
+					}
+				},
+				{
+					"order": 500000,
+					"list": true,
+					"reward": [new SecNum(10000000), new SecNum(10000000), new SecNum(10000000), new SecNum(10000000), new SecNum(0)],
+					"id": "POWER500K",
+					"group": 5,
+					"name": "Base Power 500K",
+					"description": "Upgrade base power to 500K",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER250K",
+					"rules":
+					{
+						"base_power": 500000
+					}
+				},
+				{
+					"order": 750000,
+					"list": true,
+					"reward": [new SecNum(15000000), new SecNum(15000000), new SecNum(15000000), new SecNum(15000000), new SecNum(0)],
+					"id": "POWER750K",
+					"group": 5,
+					"name": "Base Power 750K",
+					"description": "Upgrade base power to 750K",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER500K",
+					"rules":
+					{
+						"base_power": 750000
+					}
+				},
+				{
+					"order": 1000000,
+					"list": true,
+					"reward": [new SecNum(25000000), new SecNum(25000000), new SecNum(25000000), new SecNum(25000000), new SecNum(0)],
+					"id": "POWER1M",
+					"group": 5,
+					"name": "Base Power 1M",
+					"description": "Upgrade base power to 1M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER750K",
+					"rules":
+					{
+						"base_power": 1000000
+					}
+				},
+				{
+					"order": 2000000,
+					"list": true,
+					"reward": [new SecNum(50000000), new SecNum(50000000), new SecNum(50000000), new SecNum(50000000), new SecNum(0)],
+					"id": "POWER2M",
+					"group": 5,
+					"name": "Base Power 2M",
+					"description": "Upgrade base power to 2M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER1M",
+					"rules":
+					{
+						"base_power": 2000000
+					}
+				},
+				{
+					"order": 3000000,
+					"list": true,
+					"reward": [new SecNum(100000000), new SecNum(100000000), new SecNum(100000000), new SecNum(100000000), new SecNum(0)],
+					"id": "POWER3M",
+					"group": 5,
+					"name": "Base Power 3M",
+					"description": "Upgrade base power to 3M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER2M",
+					"rules":
+					{
+						"base_power": 3000000
+					}
+				},
+				{
+					"order": 4000000,
+					"list": true,
+					"reward": [new SecNum(200000000), new SecNum(200000000), new SecNum(200000000), new SecNum(200000000), new SecNum(0)],
+					"id": "POWER4M",
+					"group": 5,
+					"name": "Base Power 4M",
+					"description": "Upgrade base power to 4M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER3M",
+					"rules":
+					{
+						"base_power": 4000000
+					}
+				},
+				{
+					"order": 5000000,
+					"list": true,
+					"reward": [new SecNum(300000000), new SecNum(300000000), new SecNum(300000000), new SecNum(300000000), new SecNum(0)],
+					"id": "POWER5M",
+					"group": 5,
+					"name": "Base Power 5M",
+					"description": "Upgrade base power to 5M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER4M",
+					"rules":
+					{
+						"base_power": 5000000
+					}
+				},
+				{
+					"order": 6000000,
+					"list": true,
+					"reward": [new SecNum(400000000), new SecNum(400000000), new SecNum(400000000), new SecNum(400000000), new SecNum(0)],
+					"id": "POWER6M",
+					"group": 5,
+					"name": "Base Power 6M",
+					"description": "Upgrade base power to 6M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER5M",
+					"rules":
+					{
+						"base_power": 6000000
+					}
+				},
+				{
+					"order": 7000000,
+					"list": true,
+					"reward": [new SecNum(500000000), new SecNum(500000000), new SecNum(500000000), new SecNum(500000000), new SecNum(0)],
+					"id": "POWER7M",
+					"group": 5,
+					"name": "Base Power 7M",
+					"description": "Upgrade base power to 7M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER6M",
+					"rules":
+					{
+						"base_power": 7000000
+					}
+				},
+				{
+					"order": 8000000,
+					"list": true,
+					"reward": [new SecNum(600000000), new SecNum(600000000), new SecNum(600000000), new SecNum(600000000), new SecNum(0)],
+					"id": "POWER8M",
+					"group": 5,
+					"name": "Base Power 8M",
+					"description": "Upgrade base power to 8M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER7M",
+					"rules":
+					{
+						"base_power": 8000000
+					}
+				},
+				{
+					"order": 9000000,
+					"list": true,
+					"reward": [new SecNum(700000000), new SecNum(700000000), new SecNum(700000000), new SecNum(700000000), new SecNum(0)],
+					"id": "POWER9M",
+					"group": 5,
+					"name": "Base Power 9M",
+					"description": "Upgrade base power to 9M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER8M",
+					"rules":
+					{
+						"base_power": 9000000
+					}
+				},
+				{
+					"order": 10000000,
+					"list": true,
+					"reward": [new SecNum(800000000), new SecNum(800000000), new SecNum(800000000), new SecNum(800000000), new SecNum(0)],
+					"id": "POWER10M",
+					"group": 5,
+					"name": "Base Power 10M",
+					"description": "Upgrade base power to 10M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER9M",
+					"rules":
+					{
+						"base_power": 10000000
+					}
+				},
+				{
+					"order": 11000000,
+					"list": true,
+					"reward": [new SecNum(900000000), new SecNum(900000000), new SecNum(900000000), new SecNum(900000000), new SecNum(0)],
+					"id": "POWER11M",
+					"group": 5,
+					"name": "Base Power 11M",
+					"description": "Upgrade base power to 11M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER10M",
+					"rules":
+					{
+						"base_power": 11000000
+					}
+				},
+				{
+					"order": 12000000,
+					"list": true,
+					"reward": [new SecNum(1000000000), new SecNum(1000000000), new SecNum(1000000000), new SecNum(1000000000), new SecNum(0)],
+					"id": "POWER12M",
+					"group": 5,
+					"name": "Base Power 12M",
+					"description": "Upgrade base power to 12M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER11M",
+					"rules":
+					{
+						"base_power": 12000000
+					}
+				},
+				{
+					"order": 13000000,
+					"list": true,
+					"reward": [new SecNum(1100000000), new SecNum(1100000000), new SecNum(1100000000), new SecNum(1100000000), new SecNum(0)],
+					"id": "POWER13M",
+					"group": 5,
+					"name": "Base Power 13M",
+					"description": "Upgrade base power to 13M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER12M",
+					"rules":
+					{
+						"base_power": 13000000
+					}
+				},
+				{
+					"order": 14000000,
+					"list": true,
+					"reward": [new SecNum(1200000000), new SecNum(1200000000), new SecNum(1200000000), new SecNum(1200000000), new SecNum(0)],
+					"id": "POWER14M",
+					"group": 5,
+					"name": "Base Power 14M",
+					"description": "Upgrade base power to 14M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER13M",
+					"rules":
+					{
+						"base_power": 14000000
+					}
+				},
+				{
+					"order": 15000000,
+					"list": true,
+					"reward": [new SecNum(1300000000), new SecNum(1300000000), new SecNum(1300000000), new SecNum(1300000000), new SecNum(0)],
+					"id": "POWER15M",
+					"group": 5,
+					"name": "Base Power 15M",
+					"description": "Upgrade base power to 15M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER14M",
+					"rules":
+					{
+						"base_power": 15000000
+					}
+				},
+				{
+					"order": 16000000,
+					"list": true,
+					"reward": [new SecNum(1400000000), new SecNum(1400000000), new SecNum(1400000000), new SecNum(1400000000), new SecNum(0)],
+					"id": "POWER16M",
+					"group": 5,
+					"name": "Base Power 16M",
+					"description": "Upgrade base power to 16M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER15M",
+					"rules":
+					{
+						"base_power": 16000000
+					}
+				},
+				{
+					"order": 17000000,
+					"list": true,
+					"reward": [new SecNum(1500000000), new SecNum(1500000000), new SecNum(1500000000), new SecNum(1500000000), new SecNum(0)],
+					"id": "POWER17M",
+					"group": 5,
+					"name": "Base Power 17M",
+					"description": "Upgrade base power to 17M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER16M",
+					"rules":
+					{
+						"base_power": 17000000
+					}
+				},
+				{
+					"order": 18000000,
+					"list": true,
+					"reward": [new SecNum(1600000000), new SecNum(1600000000), new SecNum(1600000000), new SecNum(1600000000), new SecNum(0)],
+					"id": "POWER18M",
+					"group": 5,
+					"name": "Base Power 18M",
+					"description": "Upgrade base power to 18M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER17M",
+					"rules":
+					{
+						"base_power": 18000000
+					}
+				},
+				{
+					"order": 19000000,
+					"list": true,
+					"reward": [new SecNum(1700000000), new SecNum(1700000000), new SecNum(1700000000), new SecNum(1700000000), new SecNum(0)],
+					"id": "POWER19M",
+					"group": 5,
+					"name": "Base Power 19M",
+					"description": "Upgrade base power to 19M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER18M",
+					"rules":
+					{
+						"base_power": 19000000
+					}
+				},
+				{
+					"order": 20000000,
+					"list": true,
+					"reward": [new SecNum(1800000000), new SecNum(1800000000), new SecNum(1800000000), new SecNum(1800000000), new SecNum(0)],
+					"id": "POWER20M",
+					"group": 5,
+					"name": "Base Power 20M",
+					"description": "Upgrade base power to 20M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER19M",
+					"rules":
+					{
+						"base_power": 20000000
+					}
+				},
+				{
+					"order": 21000000,
+					"list": true,
+					"reward": [new SecNum(1900000000), new SecNum(1900000000), new SecNum(1900000000), new SecNum(1900000000), new SecNum(0)],
+					"id": "POWER21M",
+					"group": 5,
+					"name": "Base Power 21M",
+					"description": "Upgrade base power to 21M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER20M",
+					"rules":
+					{
+						"base_power": 21000000
+					}
+				},
+				{
+					"order": 22000000,
+					"list": true,
+					"reward": [new SecNum(2000000000), new SecNum(2000000000), new SecNum(2000000000), new SecNum(2000000000), new SecNum(0)],
+					"id": "POWER22M",
+					"group": 5,
+					"name": "Base Power 22M",
+					"description": "Upgrade base power to 22M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER21M",
+					"rules":
+					{
+						"base_power": 22000000
+					}
+				},
+				{
+					"order": 23000000,
+					"list": true,
+					"reward": [new SecNum(2100000000), new SecNum(2100000000), new SecNum(2100000000), new SecNum(2100000000), new SecNum(0)],
+					"id": "POWER23M",
+					"group": 5,
+					"name": "Base Power 23M",
+					"description": "Upgrade base power to 23M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER22M",
+					"rules":
+					{
+						"base_power": 23000000
+					}
+				},
+				{
+					"order": 24000000,
+					"list": true,
+					"reward": [new SecNum(2200000000), new SecNum(2200000000), new SecNum(2200000000), new SecNum(2200000000), new SecNum(0)],
+					"id": "POWER24M",
+					"group": 5,
+					"name": "Base Power 24M",
+					"description": "Upgrade base power to 24M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER23M",
+					"rules":
+					{
+						"base_power": 24000000
+					}
+				},
+				{
+					"order": 25000000,
+					"list": true,
+					"reward": [new SecNum(2500000000), new SecNum(2500000000), new SecNum(2500000000), new SecNum(2500000000), new SecNum(0)],
+					"id": "POWER25M",
+					"group": 5,
+					"name": "Base Power 25M",
+					"description": "Upgrade base power to 25M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER24M",
+					"rules":
+					{
+						"base_power": 25000000
+					}
+				},
+				{
+					"order": 26000000,
+					"list": true,
+					"reward": [new SecNum(5000000000), new SecNum(5000000000), new SecNum(5000000000), new SecNum(5000000000), new SecNum(0)],
+					"id": "POWER26M",
+					"group": 5,
+					"name": "Base Power 26M",
+					"description": "Upgrade base power to 26M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER25M",
+					"rules":
+					{
+						"base_power": 26000000
+					}
+				},
+				{
+					"order": 27000000,
+					"list": true,
+					"reward": [new SecNum(5200000000), new SecNum(5200000000), new SecNum(5200000000), new SecNum(5200000000), new SecNum(0)],
+					"id": "POWER27M",
+					"group": 5,
+					"name": "Base Power 27M",
+					"description": "Upgrade base power to 27M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER26M",
+					"rules":
+					{
+						"base_power": 27000000
+					}
+				},
+				{
+					"order": 28000000,
+					"list": true,
+					"reward": [new SecNum(5400000000), new SecNum(5400000000), new SecNum(5400000000), new SecNum(5400000000), new SecNum(0)],
+					"id": "POWER28M",
+					"group": 5,
+					"name": "Base Power 28M",
+					"description": "Upgrade base power to 28M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER27M",
+					"rules":
+					{
+						"base_power": 28000000
+					}
+				},
+				{
+					"order": 29000000,
+					"list": true,
+					"reward": [new SecNum(5600000000), new SecNum(5600000000), new SecNum(5600000000), new SecNum(5600000000), new SecNum(0)],
+					"id": "POWER29M",
+					"group": 5,
+					"name": "Base Power 29M",
+					"description": "Upgrade base power to 29M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER28M",
+					"rules":
+					{
+						"base_power": 29000000
+					}
+				},
+				{
+					"order": 30000000,
+					"list": true,
+					"reward": [new SecNum(5800000000), new SecNum(5800000000), new SecNum(5800000000), new SecNum(5800000000), new SecNum(0)],
+					"id": "POWER30M",
+					"group": 5,
+					"name": "Base Power 30M",
+					"description": "Upgrade base power to 30M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER29M",
+					"rules":
+					{
+						"base_power": 30000000
+					}
+				},
+				{
+					"order": 31000000,
+					"list": true,
+					"reward": [new SecNum(6000000000), new SecNum(6000000000), new SecNum(6000000000), new SecNum(6000000000), new SecNum(0)],
+					"id": "POWER31M",
+					"group": 5,
+					"name": "Base Power 31M",
+					"description": "Upgrade base power to 31M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER30M",
+					"rules":
+					{
+						"base_power": 31000000
+					}
+				},
+				{
+					"order": 32000000,
+					"list": true,
+					"reward": [new SecNum(6200000000), new SecNum(6200000000), new SecNum(6200000000), new SecNum(6200000000), new SecNum(0)],
+					"id": "POWER32M",
+					"group": 5,
+					"name": "Base Power 32M",
+					"description": "Upgrade base power to 32M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER31M",
+					"rules":
+					{
+						"base_power": 32000000
+					}
+				},
+				{
+					"order": 33000000,
+					"list": true,
+					"reward": [new SecNum(6400000000), new SecNum(6400000000), new SecNum(6400000000), new SecNum(6400000000), new SecNum(0)],
+					"id": "POWER33M",
+					"group": 5,
+					"name": "Base Power 33M",
+					"description": "Upgrade base power to 33M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER32M",
+					"rules":
+					{
+						"base_power": 33000000
+					}
+				},
+				{
+					"order": 34000000,
+					"list": true,
+					"reward": [new SecNum(6600000000), new SecNum(6600000000), new SecNum(6600000000), new SecNum(6600000000), new SecNum(0)],
+					"id": "POWER34M",
+					"group": 5,
+					"name": "Base Power 34M",
+					"description": "Upgrade base power to 34M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER33M",
+					"rules":
+					{
+						"base_power": 34000000
+					}
+				},
+				{
+					"order": 35000000,
+					"list": true,
+					"reward": [new SecNum(6800000000), new SecNum(6800000000), new SecNum(6800000000), new SecNum(6800000000), new SecNum(0)],
+					"id": "POWER35M",
+					"group": 5,
+					"name": "Base Power 35M",
+					"description": "Upgrade base power to 35M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER34M",
+					"rules":
+					{
+						"base_power": 35000000
+					}
+				},
+				{
+					"order": 36000000,
+					"list": true,
+					"reward": [new SecNum(7000000000), new SecNum(7000000000), new SecNum(7000000000), new SecNum(7000000000), new SecNum(0)],
+					"id": "POWER36M",
+					"group": 5,
+					"name": "Base Power 36M",
+					"description": "Upgrade base power to 36M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER35M",
+					"rules":
+					{
+						"base_power": 36000000
+					}
+				},
+				{
+					"order": 37000000,
+					"list": true,
+					"reward": [new SecNum(7200000000), new SecNum(7200000000), new SecNum(7200000000), new SecNum(7200000000), new SecNum(0)],
+					"id": "POWER37M",
+					"group": 5,
+					"name": "Base Power 37M",
+					"description": "Upgrade base power to 37M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER36M",
+					"rules":
+					{
+						"base_power": 37000000
+					}
+				},
+				{
+					"order": 38000000,
+					"list": true,
+					"reward": [new SecNum(7400000000), new SecNum(7400000000), new SecNum(7400000000), new SecNum(7400000000), new SecNum(0)],
+					"id": "POWER38M",
+					"group": 5,
+					"name": "Base Power 38M",
+					"description": "Upgrade base power to 38M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER37M",
+					"rules":
+					{
+						"base_power": 38000000
+					}
+				},
+				{
+					"order": 39000000,
+					"list": true,
+					"reward": [new SecNum(7600000000), new SecNum(7600000000), new SecNum(7600000000), new SecNum(7600000000), new SecNum(0)],
+					"id": "POWER39M",
+					"group": 5,
+					"name": "Base Power 39M",
+					"description": "Upgrade base power to 39M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER38M",
+					"rules":
+					{
+						"base_power": 39000000
+					}
+				},
+				{
+					"order": 40000000,
+					"list": true,
+					"reward": [new SecNum(7800000000), new SecNum(7800000000), new SecNum(7800000000), new SecNum(7800000000), new SecNum(0)],
+					"id": "POWER40M",
+					"group": 5,
+					"name": "Base Power 40M",
+					"description": "Upgrade base power to 40M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER39M",
+					"rules":
+					{
+						"base_power": 40000000
+					}
+				},
+				{
+					"order": 41000000,
+					"list": true,
+					"reward": [new SecNum(10250000000), new SecNum(10250000000), new SecNum(10250000000), new SecNum(10250000000), new SecNum(0)],
+					"id": "POWER41M",
+					"group": 5,
+					"name": "Base Power 41M",
+					"description": "Upgrade base power to 41M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER40M",
+					"rules":
+					{
+						"base_power": 41000000
+					}
+				},
+				{
+					"order": 42000000,
+					"list": true,
+					"reward": [new SecNum(10500000000), new SecNum(10500000000), new SecNum(10500000000), new SecNum(10500000000), new SecNum(0)],
+					"id": "POWER42M",
+					"group": 5,
+					"name": "Base Power 42M",
+					"description": "Upgrade base power to 42M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER41M",
+					"rules":
+					{
+						"base_power": 42000000
+					}
+				},
+				{
+					"order": 43000000,
+					"list": true,
+					"reward": [new SecNum(10750000000), new SecNum(10750000000), new SecNum(10750000000), new SecNum(10750000000), new SecNum(0)],
+					"id": "POWER43M",
+					"group": 5,
+					"name": "Base Power 43M",
+					"description": "Upgrade base power to 43M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER42M",
+					"rules":
+					{
+						"base_power": 43000000
+					}
+				},
+				{
+					"order": 44000000,
+					"list": true,
+					"reward": [new SecNum(11000000000), new SecNum(11000000000), new SecNum(11000000000), new SecNum(11000000000), new SecNum(0)],
+					"id": "POWER44M",
+					"group": 5,
+					"name": "Base Power 44M",
+					"description": "Upgrade base power to 44M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER43M",
+					"rules":
+					{
+						"base_power": 44000000
+					}
+				},
+				{
+					"order": 45000000,
+					"list": true,
+					"reward": [new SecNum(11250000000), new SecNum(11250000000), new SecNum(11250000000), new SecNum(11250000000), new SecNum(0)],
+					"id": "POWER45M",
+					"group": 5,
+					"name": "Base Power 45M",
+					"description": "Upgrade base power to 45M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER44M",
+					"rules":
+					{
+						"base_power": 45000000
+					}
+				},
+				{
+					"order": 46000000,
+					"list": true,
+					"reward": [new SecNum(11500000000), new SecNum(11500000000), new SecNum(11500000000), new SecNum(11500000000), new SecNum(0)],
+					"id": "POWER46M",
+					"group": 5,
+					"name": "Base Power 46M",
+					"description": "Upgrade base power to 46M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER45M",
+					"rules":
+					{
+						"base_power": 46000000
+					}
+				},
+				{
+					"order": 47000000,
+					"list": true,
+					"reward": [new SecNum(11750000000), new SecNum(11750000000), new SecNum(11750000000), new SecNum(11750000000), new SecNum(0)],
+					"id": "POWER47M",
+					"group": 5,
+					"name": "Base Power 47M",
+					"description": "Upgrade base power to 47M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER46M",
+					"rules":
+					{
+						"base_power": 47000000
+					}
+				},
+				{
+					"order": 48000000,
+					"list": true,
+					"reward": [new SecNum(12000000000), new SecNum(12000000000), new SecNum(12000000000), new SecNum(12000000000), new SecNum(0)],
+					"id": "POWER48M",
+					"group": 5,
+					"name": "Base Power 48M",
+					"description": "Upgrade base power to 48M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER47M",
+					"rules":
+					{
+						"base_power": 48000000
+					}
+				},
+				{
+					"order": 49000000,
+					"list": true,
+					"reward": [new SecNum(12250000000), new SecNum(12250000000), new SecNum(12250000000), new SecNum(12250000000), new SecNum(0)],
+					"id": "POWER49M",
+					"group": 5,
+					"name": "Base Power 49M",
+					"description": "Upgrade base power to 49M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER48M",
+					"rules":
+					{
+						"base_power": 49000000
+					}
+				},
+				{
+					"order": 50000000,
+					"list": true,
+					"reward": [new SecNum(12500000000), new SecNum(12500000000), new SecNum(12500000000), new SecNum(12500000000), new SecNum(0)],
+					"id": "POWER50M",
+					"group": 5,
+					"name": "Base Power 50M",
+					"description": "Upgrade base power to 50M",
+					"hint": "Upgrade buildings that increase health",
+					"questimage": "military.png",
+					"prereq": "POWER49M",
+					"rules":
+					{
+						"base_power": 50000000
 					}
 				},
 

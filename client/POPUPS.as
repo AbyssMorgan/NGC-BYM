@@ -639,6 +639,7 @@ package
          };
          var DisplayWorkerNext:Function = function(param1:int, param2:*):void
          {
+			BUILDINGS.Hide();
             var _loc4_:BFOUNDATION = null;
             var _loc3_:int = QUEUE.GetFinishCost();
             GLOBAL._selectedBuilding = QUEUE.GetBuilding();
@@ -652,7 +653,8 @@ package
             {
                STORE._storeItems.SP4.c = [_loc3_];
                STORE.BuyB("SP4");
-               POPUPS.Next();
+			   POPUPS.Next();
+			   return;
             }
             if(param1 == 0)
             {
@@ -724,6 +726,7 @@ package
             mc.bGet.Highlight = true;
          }
          POPUPS.Push(mc,null,null,null,workerImage);
+		 BUILDINGS.Hide();
       }
       
       public static function DisplayPleaseBuy(param1:String) : void

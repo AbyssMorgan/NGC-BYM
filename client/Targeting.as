@@ -307,7 +307,7 @@ package
 
          // Performance optimization: Cache range query results within the same frame
          _currentFrame = GLOBAL._frameNumber;
-         var cacheKey:String = param1 + "_" + int(param2.x) + "_" + int(param2.y) + "_" + param3 + "_" + (param4 ? param4._id : "null");
+         var cacheKey:String = param1 + "_" + int(param2.x) + "_" + int(param2.y) + "_" + param3 + "_" + (param4 ? param4._id : "null") + "_" + only_targetable;
          
          // Check if we have a cached result from this frame
          if(_rangeQueryCache[cacheKey] && _rangeQueryFrameStamp[cacheKey] == _currentFrame)

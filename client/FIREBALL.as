@@ -256,11 +256,11 @@ package
          var _loc6_:Array = null;
          if(this._targetCreep._movement == "fly")
          {
-            _loc6_ = Targeting.getCreepsInRange(_splash,new Point(_tmpX,_tmpY),Targeting.getOldStyleTargets(2));
+            _loc6_ = Targeting.getCreepsInRange(_splash,new Point(_tmpX,_tmpY),Targeting.getOldStyleTargets(2), null, _damage > 0);
          }
          else
          {
-            _loc6_ = Targeting.getCreepsInRange(_splash,new Point(_tmpX,_tmpY),Targeting.getOldStyleTargets(0));
+            _loc6_ = Targeting.getCreepsInRange(_splash,new Point(_tmpX,_tmpY),Targeting.getOldStyleTargets(0), null, _damage > 0);
          }
          var _loc7_:int = 0;
          var _loc8_:int = 0;
@@ -272,21 +272,8 @@ package
             {
                if(_loc2_ == this._targetCreep)
                {
-                  if(_damage > 0)
-                  {
-                     _loc2_.modifyHealth(-_damage);
-                     _loc7_ += _damage;
-                  }
-                //   else if(_loc2_._creatureID.substr(0,1) == "G")
-                //   {
-                //      _loc2_.modifyHealth(-_damage * 0.1);
-                //      _loc7_ += _damage * 0.1;
-                //   }
-                  else
-                  {
-                     _loc2_.modifyHealth(-_damage);
-                     _loc7_ += _damage;
-                  }
+                  _loc2_.modifyHealth(-_damage);
+                  _loc7_ += _damage;
                   if(_loc2_.health > _loc2_.maxHealth)
                   {
                      _loc7_ -= _loc2_.maxHealth - _loc2_.health;

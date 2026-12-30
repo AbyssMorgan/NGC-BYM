@@ -442,8 +442,9 @@ package com.monsters.monsters.creeps
 				_gridMoveCounter = 0;
 				
 				// Calculate current grid position
-				var currentGridX:int = int(_tmpPoint.x / GRID_CELL_SIZE);
-				var currentGridY:int = int(_tmpPoint.y / GRID_CELL_SIZE);
+				var currentGridPosition:Point = GRID.FromISO(_tmpPoint.x,_tmpPoint.y);
+				var currentGridX:int = int(currentGridPosition.x / GRID_CELL_SIZE);
+				var currentGridY:int = int(currentGridPosition.y / GRID_CELL_SIZE);
 				
 				// Only call CreepCellMove if we've moved to a different grid cell
 				if(!_lastGridPosition || _lastGridPosition.x != currentGridX || _lastGridPosition.y != currentGridY)
@@ -756,7 +757,10 @@ package com.monsters.monsters.creeps
 				changeModeRetreat();
 				return;
 			}
-			_targetCreeps = Targeting.getCreepsInRange(500,_tmpPoint,attackFlags,this);
+			_targetCreeps = Targeting.getCreepsInRange(500,_tmpPoint,attackFlags,this, false);
+			if(_targetCreeps.length == 0){
+				_targetCreeps = Targeting.getCreepsInRange(1000,_tmpPoint,attackFlags,this, false);
+			}
 			if(_targetCreeps.length > 0)
 			{
 				_targetCreeps = GLOBAL.shuffle_array(_targetCreeps);
@@ -789,7 +793,7 @@ package com.monsters.monsters.creeps
 					} else {
 						target_stats = CREATURELOCKER._creatures[target_id];
 					}
-					if(target_stats.antiHeal || (_creatureID == "C19" && target_stats.antiGroundHeal) || _targetCreeps[0].creep._behaviour == k_sBHVR_RETREAT || _targetCreeps[0].creep.health == _targetCreeps[0].creep.maxHealth){
+					if(target_stats.antiHeal || (_creatureID == "C19" && target_stats.antiGroundHeal) || _targetCreeps[0].creep._behaviour == k_sBHVR_RETREAT || _targetCreeps[0].creep.health >= _targetCreeps[0].creep.maxHealth){
 						_targetCreeps.shift();
 						continue;
 					}

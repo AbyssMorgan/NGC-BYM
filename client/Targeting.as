@@ -301,7 +301,7 @@ package
          return _loc2_ | k_TARGETS_ATTACKERS;
       }
       
-      public static function getCreepsInRange(param1:Number, param2:Point, param3:int = 0, param4:MonsterBase = null) : Array
+      public static function getCreepsInRange(param1:Number, param2:Point, param3:int = 0, param4:MonsterBase = null, only_targetable:Boolean = true) : Array
       {
          if(!param2) return [];
 
@@ -354,7 +354,7 @@ package
                   
                   if(!_loc14_ || !_loc14_._tmpPoint) continue;
                   
-                  if(_loc14_.health > 0 && _loc14_.isTargetable && _loc14_ != param4 && canHitCreep(param3,_loc14_.defenseFlags))
+                  if(_loc14_.health > 0 && ((only_targetable && _loc14_.isTargetable) || !only_targetable) && _loc14_ != param4 && canHitCreep(param3,_loc14_.defenseFlags))
                   {
                      _loc15_ = _loc14_.health;
                      _loc16_ = PATHING.FromISO(_loc14_._tmpPoint);

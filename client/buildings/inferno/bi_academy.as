@@ -26,6 +26,8 @@ package buildings.inferno {
 				{"r1":new SecNum(100000000), "r2":new SecNum(100000000), "r3":new SecNum(100000000), "r4":new SecNum(0), "time":new SecNum(86400 * 4), "re":[[14,1,14],[8,1,4],[12,1,2]]}, // Level 7
 				{"r1":new SecNum(250000000), "r2":new SecNum(250000000), "r3":new SecNum(250000000), "r4":new SecNum(0), "time":new SecNum(86400 * 5), "re":[[14,1,16],[8,1,4],[12,1,2]]}, // Level 8
 				{"r1":new SecNum(500000000), "r2":new SecNum(500000000), "r3":new SecNum(500000000), "r4":new SecNum(0), "time":new SecNum(86400 * 6), "re":[[14,1,18],[8,1,4],[12,1,2]]}, // Level 9
+				{"r1":new SecNum(2500000000), "r2":new SecNum(2500000000), "r3":new SecNum(2500000000), "r4":new SecNum(0), "time":new SecNum(86400 * 7), "re":[[14,1,20],[8,1,4],[12,1,2]]}, // Level 10
+				{"r1":new SecNum(5000000000), "r2":new SecNum(5000000000), "r3":new SecNum(5000000000), "r4":new SecNum(0), "time":new SecNum(86400 * 8), "re":[[14,1,22],[8,1,4],[12,1,2]]}, // Level 11
 			],
 			"imageData":{
 				"baseurl":"buildings/iacademy/",
@@ -78,7 +80,12 @@ package buildings.inferno {
 				3, // Level 17
 				3, // Level 18
 				3, // Level 19
-				3, // Level 20 
+				3, // Level 20
+				3, // Level 21
+				3, // Level 22
+				3, // Level 23
+				3, // Level 24
+				3, // Level 25
 			],
 			"hp":[
 				6000, // Level 1
@@ -90,6 +97,8 @@ package buildings.inferno {
 				40000, // Level 7
 				45000, // Level 8
 				50000, // Level 9
+				60000, // Level 10
+				80000, // Level 11
 			],
 			"repairTime":[
 				3800, // Level 1 
@@ -101,6 +110,8 @@ package buildings.inferno {
 				50000, // Level 7
 				60000, // Level 8
 				70000, // Level 9
+				80000, // Level 10
+				90000, // Level 11
 			]
 		};
 		

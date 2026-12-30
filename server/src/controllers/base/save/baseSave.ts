@@ -64,6 +64,7 @@ export const baseSave: KoaController = async (ctx) => {
 
 	if (!baseSave) throw saveFailureErr();
 
+	const firstRun = baseSave.damage == 0;
 	const isOwner = baseSave.saveuserid === user.userid;
 	const isOutpostOwner = isOwner && baseSave.type === BaseType.OUTPOST;
 	const isAttack = !isOwner && baseSave.attackid !== 0;
@@ -274,6 +275,9 @@ export const baseSave: KoaController = async (ctx) => {
 
 							// userSave.credits += getShinyPointsByLevel(baseSave.level);
 							userSave.empirevalue += getConquerorPointsByLevel(baseSave.level);
+							if(firstRun){
+								userSave.empirevalue += isProbable(10) ? getConquerorPointsByLevel(baseSave.level) : 0;
+							}
 							postgres.em.persist(userSave);
 							await postgres.em.flush();
 						} else if(baseSave.wmid == EnumYardType.MOLOCH_OUTPOST){
@@ -290,6 +294,9 @@ export const baseSave: KoaController = async (ctx) => {
 
 							// userSave.credits += getShinyPointsByLevel(baseSave.level);
 							userSave.empirevalue += getConquerorPointsByLevel(baseSave.level);
+							if(firstRun){
+								userSave.empirevalue += isProbable(10) ? getConquerorPointsByLevel(baseSave.level) : 0;
+							}
 							postgres.em.persist(userSave);
 							await postgres.em.flush();
 						} else if(baseSave.wmid == EnumYardType.MIRANDA_OUTPOST){
@@ -303,24 +310,27 @@ export const baseSave: KoaController = async (ctx) => {
 								userSave.stats.assault_mo_4 ??= 0;
 								userSave.stats.assault_mo_4++;
 							}
-
+							var bonus = firstRun ? 10 : 0;
 							switch(baseSave.level){
 								case 120: {
-									userSave.crystals += (isProbable(40) ? 1 : 0) + (isProbable(40) ? 1 : 0) + (isProbable(40) ? 1 : 0);
+									userSave.crystals += (isProbable(60 + bonus) ? 1 : 0) + (isProbable(60 + bonus) ? 1 : 0) + (isProbable(60 + bonus) ? 1 : 0);
 									break;
 								}
 								case 110: {
-									userSave.crystals += (isProbable(30) ? 1 : 0) + (isProbable(30) ? 1 : 0);
+									userSave.crystals += (isProbable(40 + bonus) ? 1 : 0) + (isProbable(40 + bonus) ? 1 : 0);
 									break;
 								}
 								case 100: {
-									userSave.crystals += (isProbable(20) ? 1 : 0);
+									userSave.crystals += (isProbable(20 + bonus) ? 1 : 0);
 									break;
 								}
 							}
 							
 							// userSave.credits += getShinyPointsByLevel(baseSave.level);
 							userSave.empirevalue += getConquerorPointsByLevel(baseSave.level);
+							if(firstRun){
+								userSave.empirevalue += isProbable(10) ? getConquerorPointsByLevel(baseSave.level) : 0;
+							}
 							postgres.em.persist(userSave);
 							await postgres.em.flush();
 						} else if(baseSave.wmid == EnumYardType.PUMPKIN_OUTPOST){
